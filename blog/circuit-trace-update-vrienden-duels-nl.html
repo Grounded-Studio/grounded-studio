@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/webp" sizes="96x96" href="/assets/favicon-gs.webp">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-gs-32.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#818cf8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circuit Trace-update: vrienden uitnodigen met een link, duels en een weekranglijst | Grounded Studio</title>
+    <meta name="description" content="Circuit Trace 2.1.0 vervangt vriendencodes door een uitnodigingslink met één tik, laat je vrienden uitdagen vanaf het winscherm en voegt revanche, een onderlinge stand en een wekelijkse vriendenranglijst toe.">
+    <meta name="keywords" content="Circuit Trace update, vrienden uitnodigen, duels, revanche, weekranglijst, puzzelspel met vrienden, Godot, Grounded Studio">
+    <meta name="author" content="Grounded Studio">
+    <link rel="canonical" href="https://grounded-studio.app/blog/circuit-trace-update-vrienden-duels-nl.html">
+    <link rel="alternate" hreflang="en" href="https://grounded-studio.app/blog/circuit-trace-2-1-0-friends-duels.html">
+    <link rel="alternate" hreflang="nl" href="https://grounded-studio.app/blog/circuit-trace-update-vrienden-duels-nl.html">
+    <meta property="og:url" content="https://grounded-studio.app/blog/circuit-trace-update-vrienden-duels-nl.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:title" content="Circuit Trace 2.1.0: vrienden uitnodigen met een link, duels en een weekranglijst">
+    <meta property="og:description" content="Vrienden toevoegen met één tik, duels vanaf het winscherm, revanche, onderlinge stand en een wekelijkse vriendenranglijst.">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://grounded-studio.app/assets/og-circuittrace.jpg">
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "Article", "headline": "Circuit Trace 2.1.0: vrienden uitnodigen met een link, duels en een weekranglijst", "description": "Circuit Trace 2.1.0 vervangt vriendencodes door een uitnodigingslink met één tik, laat je vrienden uitdagen vanaf het winscherm en voegt revanche, een onderlinge stand en een wekelijkse vriendenranglijst toe.", "image": "https://grounded-studio.app/assets/og-circuittrace.jpg", "inLanguage": "nl", "author": {"@type": "Organization", "name": "Grounded Studio"}, "publisher": {"@type": "Organization", "name": "Grounded Studio", "url": "https://grounded-studio.app/"}, "datePublished": "2026-12-06", "dateModified": "2026-12-06", "mainEntityOfPage": "https://grounded-studio.app/blog/circuit-trace-update-vrienden-duels-nl.html"}
+    </script>
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://grounded-studio.app/"}, {"@type": "ListItem", "position": 2, "name": "Games", "item": "https://grounded-studio.app/games.html"}, {"@type": "ListItem", "position": 3, "name": "Circuit Trace", "item": "https://grounded-studio.app/games/circuit-trace.html"}, {"@type": "ListItem", "position": 4, "name": "Update 2.1.0", "item": "https://grounded-studio.app/blog/circuit-trace-update-vrienden-duels-nl.html"}]}
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { background: #0a0f1a; color: #f1f5f9; font-family: 'Inter', system-ui, sans-serif; line-height: 1.6; }
+        :root { --fl:#818cf8; --fl2:#6366f1; --gs:#818cf8; --gs-glow:rgba(129,140,248,0.3); --border:rgba(255,255,255,0.07); --muted:#94a3b8; }
+        .c { max-width:760px; margin:0 auto; padding:0 28px; }
+        .c-wide { max-width:1000px; margin:0 auto; padding:0 28px; }
+        nav { position:fixed; top:0; left:0; right:0; z-index:200; padding:16px 0; background:rgba(10,15,26,.95); border-bottom:1px solid var(--border); backdrop-filter:blur(24px); }
+        .nav-inner { display:flex; align-items:center; justify-content:space-between; }
+        .nav-logo { display:flex; align-items:center; gap:11px; text-decoration:none; color:#fff; }
+        .nav-mark { width:34px; height:34px; border-radius:9px; overflow:hidden; box-shadow:0 0 16px var(--gs-glow); }
+        .nav-mark img { width:100%; height:100%; }
+        .nav-name { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:.9rem; }
+        .nav-back { color:#94a3b8; text-decoration:none; font-size:.875rem; font-weight:500; }
+        .article-header { padding:140px 0 60px; }
+        .breadcrumb { display:flex; gap:8px; font-size:.75rem; color:#475569; margin-bottom:24px; flex-wrap:wrap; }
+        .breadcrumb a { color:#475569; text-decoration:none; }
+        .article-cat { display:inline-flex; padding:5px 14px; border-radius:100px; border:1px solid rgba(129,140,248,.3); background:rgba(129,140,248,.08); color:var(--fl); font-size:.7rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; margin-bottom:20px; }
+        .article-header h1 { font-family:'Space Grotesk',sans-serif; font-size:clamp(1.8rem,4vw,2.8rem); font-weight:800; letter-spacing:-.03em; line-height:1.15; margin-bottom:20px; }
+        .article-meta { display:flex; gap:20px; color:#475569; font-size:.8rem; padding-bottom:32px; border-bottom:1px solid var(--border); flex-wrap:wrap; }
+        .article-body { padding:48px 0 80px; }
+        .article-body p { font-size:1.05rem; color:#cbd5e1; line-height:1.85; margin-bottom:24px; }
+        .article-body h2 { font-family:'Space Grotesk',sans-serif; font-size:1.4rem; font-weight:800; margin:48px 0 16px; color:#fff; }
+        .article-body h3 { font-size:1.05rem; font-weight:700; margin:28px 0 10px; color:#f1f5f9; }
+        .article-body ul, .article-body ol { padding-left:24px; margin-bottom:24px; }
+        .article-body li { font-size:1rem; color:#cbd5e1; line-height:1.8; margin-bottom:8px; }
+        .article-body strong { color:#fff; font-weight:700; }
+        .pull-quote { background:rgba(129,140,248,.08); border:1px solid rgba(129,140,248,.25); border-radius:16px; padding:28px; margin:32px 0; }
+        .pull-quote p { font-family:'Space Grotesk',sans-serif; font-size:1.15rem; font-weight:600; color:#fff; margin:0; line-height:1.5; }
+        .tip-card { background:rgba(255,255,255,.03); border:1px solid var(--border); border-left:3px solid var(--fl); border-radius:0 16px 16px 0; padding:24px 28px; margin:32px 0; }
+        .tip-card h3 { font-family:'Space Grotesk',sans-serif; font-size:1.05rem; font-weight:800; margin-bottom:10px; color:#fff; }
+        .tip-card p { font-size:.95rem; color:var(--muted); line-height:1.75; margin:0; }
+        .app-cta { background:rgba(129,140,248,.06); border:1px solid rgba(129,140,248,.2); border-radius:20px; padding:32px; margin:48px 0; text-align:center; }
+        .app-cta h3 { font-family:'Space Grotesk',sans-serif; font-size:1.2rem; font-weight:800; margin-bottom:8px; }
+        .app-cta p { color:var(--muted); font-size:.9rem; margin-bottom:20px; line-height:1.7; }
+        .app-cta a { display:inline-flex; align-items:center; gap:12px; padding:14px 28px; border-radius:14px; background:rgba(129,140,248,.15); border:1px solid rgba(129,140,248,.4); color:var(--fl); text-decoration:none; font-weight:700; font-size:.9rem; }
+        .related { padding:60px 0; border-top:1px solid var(--border); }
+        .related h2 { font-family:'Space Grotesk',sans-serif; font-size:1.2rem; font-weight:800; margin-bottom:24px; }
+        .related-cards { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+        @media (max-width:700px) { .related-cards { grid-template-columns:1fr; } }
+        .related-card { background:rgba(255,255,255,.03); border:1px solid var(--border); border-radius:14px; padding:20px 24px; text-decoration:none; color:inherit; display:block; }
+        .related-card .cat { font-size:.68rem; font-weight:700; color:var(--fl); letter-spacing:.08em; text-transform:uppercase; margin-bottom:8px; }
+        .related-card .title { font-size:.95rem; font-weight:700; line-height:1.4; }
+        footer { border-top:1px solid var(--border); padding:36px 0; }
+        .foot-inner { display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; align-items:center; }
+        .foot-logo { display:flex; align-items:center; gap:10px; text-decoration:none; color:#fff; }
+        .foot-mark { width:32px; height:32px; border-radius:8px; overflow:hidden; }
+        .foot-mark img { width:100%; height:100%; }
+        .foot-name { font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:.85rem; }
+        .shots { display:grid; grid-template-columns:repeat(2,1fr); gap:20px; margin:32px auto; max-width:520px; }
+        .shots figure { margin:0; text-align:center; }
+        .shots img { width:100%; height:auto; display:block; }
+        .shots figcaption { margin-top:10px; font-size:.82rem; color:var(--muted); }
+        .facts { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:28px 0; }
+        .facts div { background:rgba(255,255,255,.03); border:1px solid var(--border); border-radius:14px; padding:18px; text-align:center; }
+        .facts strong { display:block; font-family:'Space Grotesk',sans-serif; font-size:1.6rem; color:var(--fl); }
+        .facts span { font-size:.82rem; color:var(--muted); }
+        @media (max-width:600px) { .facts { grid-template-columns:1fr; } }
+        #read-progress { position:fixed; top:0; left:0; height:3px; width:0%; z-index:9999; background:linear-gradient(90deg,var(--fl),var(--fl2)); transition:width .08s linear; pointer-events:none; }
+    </style>
+<!-- xp-css:start --><style>.xp{padding:40px 20px;border-top:1px solid rgba(127,127,127,.2);color:inherit;font-family:inherit}
+.xp-in{max-width:1080px;margin:0 auto}
+.xp-h{margin:0 0 16px;text-align:center;font-size:1.05rem;font-weight:700;line-height:1.3}
+.xp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+a.xp-card{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;background:rgba(127,127,127,.08);border:1px solid rgba(127,127,127,.2);color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
+a.xp-card:hover{transform:translateY(-2px);border-color:rgba(127,127,127,.45)}
+.xp-card img{width:48px;height:48px;border-radius:12px;flex:0 0 48px;margin:0}
+.xp-t{display:block;font-weight:700;font-size:.98rem;line-height:1.25}
+.xp-d{display:block;margin-top:3px;font-size:.84rem;line-height:1.4;opacity:.75}
+.xp-note{margin:14px 0 0;text-align:center;font-size:.78rem;opacity:.65}
+.xp-note a{color:inherit}
+.xp [data-xp-lang]{display:none}
+html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lang="en"]{display:block}</style><!-- xp-css:end -->
+</head>
+<body>
+<div id="read-progress"></div>
+<nav><div class="c-wide"><div class="nav-inner"><a href="/" class="nav-logo"><div class="nav-mark"><img src="../assets/logo-gs.webp" alt="Grounded Studio" width="34" height="34" decoding="async"></div><span class="nav-name">Grounded Studio</span></a><a href="../games/circuit-trace.html" class="nav-back">← Circuit Trace</a></div></div></nav>
+
+<article>
+    <div class="article-header">
+        <div class="c">
+            <div class="breadcrumb"><a href="/">Home</a> / <a href="../games.html">Games</a> / <a href="../games/circuit-trace.html">Circuit Trace</a> / <span>Update 2.1.0</span></div>
+            <div class="article-cat">🆕 Update</div>
+            <h1>Circuit Trace 2.1.0: vrienden uitnodigen met een link, duels en een weekranglijst</h1>
+            <div class="article-meta"><span>📅 6 december 2026</span><span>⏱ 4 min lezen</span><span>✍️ Grounded Studio</span></div>
+        </div>
+    </div>
+
+    <div class="article-body">
+        <div class="c">
+            <p>Circuit Trace heeft al een tijd duels met vrienden, maar weinig spelers gebruikten ze. Toen we keken waarom, zat het probleem in de eerste stap: je moest een code van vijf tekens kopiëren en versturen, en je vriend moest hem intypen. Versie 2.1.0 haalt die stap weg en geeft vrienden meer redenen om samen te blijven spelen.</p>
+
+            <div class="facts">
+                <div><strong>1 tik</strong><span>om een vriend toe te voegen</span></div>
+                <div><strong>4</strong><span>nieuwe manieren om samen te spelen</span></div>
+                <div><strong>Maandag</strong><span>begint de weekranglijst opnieuw</span></div>
+            </div>
+
+            <h2>Wat is er nieuw</h2>
+
+            <ul>
+                <li><strong>Uitnodigen met een link.</strong> Tik op NODIG EEN VRIEND UIT, stuur je link, en je vriend tikt op VOEG TOE. Geen codes typen. Codes werken nog steeds als reserve.</li>
+                <li><strong>Uitdagen vanaf het winscherm.</strong> Na de dagpuzzel of een Tijdrit daag je één vriend of iedereen tegelijk uit.</li>
+                <li><strong>Revanche.</strong> Duel verloren? Eén tik op ↻ en je slaat terug met een nieuwe run of je resultaat van vandaag.</li>
+                <li><strong>Onderlinge stand.</strong> Bij elke vriend zie je jullie stand, zoals Jij 3 – 2.</li>
+                <li><strong>Deze week.</strong> Een ranglijst met je vrienden voor de beste Tijdrit en het aantal dagpuzzels, elke maandag opnieuw.</li>
+            </ul>
+
+            <div class="shots">
+                <figure><img src="../assets/screen-ct-friends-nl.webp" alt="De ranglijst Deze week en de onderlinge stand op het vriendenscherm" width="560" height="1183" loading="lazy" decoding="async"><figcaption>Weekranglijst en onderlinge stand</figcaption></figure>
+                <figure><img src="../assets/screen-ct-friends-2-nl.webp" alt="Het winscherm van de dagpuzzel met de knop Daag een vriend uit" width="560" height="1183" loading="lazy" decoding="async"><figcaption>Daag meteen na je winst een vriend uit</figcaption></figure>
+            </div>
+
+            <h2>Waarom een link in plaats van een code</h2>
+
+            <p>De uitnodigingslink wijst naar circuittrace.app, onze eigen website. Op een telefoon met de game opent Android de link meteen in Circuit Trace, dat de vriend opzoekt en vraagt of je hem of haar wilt toevoegen. Zonder de game toont dezelfde link een pagina met een knop naar de Play Store en de code, zodat niemand vastloopt.</p>
+
+            <div class="pull-quote">
+                <p>"De beste sociale functie is er een die niemand hoeft uit te leggen."</p>
+            </div>
+
+            <h2>Eerlijke duels</h2>
+
+            <p>Eén kleine verandering doet meer dan je zou denken: in een duel telt nu alleen je eerste poging. Eerst verving elke nieuwe Tijdrit-run je resultaat, zodat je kon blijven proberen tot je won. Nu is een duel een echt duel, en wil je nog een keer, dan vraag je om revanche.</p>
+
+            <p>Voor de weekranglijst was heel weinig nieuwe data nodig: alleen je beste Tijdrit-score van de week en hoeveel dagpuzzels je oploste, opgeslagen op je bestaande anonieme spelersprofiel en elke week overschreven. Het privacybeleid is daarop aangepast.</p>
+
+            <div class="tip-card">
+                <h3>👥 Meer weten?</h3>
+                <p>Het <a href="https://circuittrace.app/nl/blog/vrienden-uitnodigen-en-duels.html" target="_blank" rel="noopener" style="color:var(--fl);text-decoration:underline;text-underline-offset:3px">artikel over vrienden en duels</a> op circuittrace.app laat elke stap zien, met screenshots.</p>
+            </div>
+
+            <div class="app-cta">
+                <h3>👥 Daag je vrienden uit</h3>
+                <p>700+ gratis puzzels in een campagne en 6 levelpakketten, plus Eindeloos, dag- en weekpuzzels, een Tijdrit en duels met vrienden.</p>
+                <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
+                    <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener">Download op Google Play →</a>
+                    <a href="https://circuittrace.app/nl/" target="_blank" rel="noopener">🌐 circuittrace.app →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</article>
+
+<div class="related">
+    <div class="c">
+        <h2>Related</h2>
+        <div class="related-cards">
+            <a href="https://circuittrace.app/nl/blog/vrienden-uitnodigen-en-duels.html" target="_blank" rel="noopener" class="related-card"><div class="cat">👥 Circuit Trace blog</div><div class="title">Vrienden uitnodigen, revanche en een weekranglijst →</div></a>
+            <a href="circuit-trace-update-cube-pro-nl.html" class="related-card"><div class="cat">🧊 Update 2.0.9</div><div class="title">Cube Pro, het eerste extra puzzelpakket →</div></a>
+            <a href="circuit-trace-2-1-0-friends-duels.html" class="related-card"><div class="cat">🇬🇧 English</div><div class="title">Read this update in English →</div></a>
+        </div>
+</div>
+
+<!-- xp:start --><section class="xp" aria-label="Apps"><div class="xp-in"><div data-xp-lang="nl"><p class="xp-h">Probeer ook onze andere apps</p><div class="xp-grid"><a class="xp-card" href="https://buildexact.app/nl/"><img src="https://grounded-studio.app/assets/icon-bx.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">BuildExact</span><span class="xp-d">Bouwcalculators, offertes en facturen. Werkt offline.</span></span></a><a class="xp-card" href="https://freshgarant.app/nl/"><img src="https://grounded-studio.app/assets/icon-vg.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">FreshGarant</span><span class="xp-d">Houdbaarheid van je eten bijhouden, met herinnering op tijd.</span></span></a><a class="xp-card" href="https://kwispelboek.app/"><img src="https://grounded-studio.app/assets/icon-kb.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Kwispelboek</span><span class="xp-d">Vaccinaties, medicijnen en dierenarts van je huisdieren op één plek.</span></span></a><a class="xp-card" href="https://circuittrace.app/nl/"><img src="https://grounded-studio.app/assets/icon-ct.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Circuit Trace</span><span class="xp-d">700+ verbind-de-stippen puzzels in 9 spelmodi.</span></span></a></div><p class="xp-note">Gratis voor Android · <a href="https://grounded-studio.app/">van Grounded Studio</a></p></div><div data-xp-lang="en"><p class="xp-h">Try our other apps</p><div class="xp-grid"><a class="xp-card" href="https://buildexact.app/"><img src="https://grounded-studio.app/assets/icon-bx.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">BuildExact</span><span class="xp-d">Building calculators, quotes and invoices. Works offline.</span></span></a><a class="xp-card" href="https://freshgarant.app/"><img src="https://grounded-studio.app/assets/icon-vg.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">FreshGarant</span><span class="xp-d">Track food expiry dates and get a reminder in time.</span></span></a><a class="xp-card" href="https://wagbook.app/"><img src="https://grounded-studio.app/assets/icon-kb.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Wagbook</span><span class="xp-d">Vaccinations, medication and vet visits for your pets in one place.</span></span></a><a class="xp-card" href="https://circuittrace.app/"><img src="https://grounded-studio.app/assets/icon-ct.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Circuit Trace</span><span class="xp-d">700+ connect-the-dots puzzles in 9 game modes.</span></span></a></div><p class="xp-note">Free for Android · <a href="https://grounded-studio.app/">by Grounded Studio</a></p></div></div></section><!-- xp:end -->
+<footer>
+    <div class="c">
+        <div class="foot-inner">
+            <a href="/" class="foot-logo"><div class="foot-mark"><img src="../assets/logo-gs.webp" alt="Grounded Studio" width="32" height="32" decoding="async"></div><span class="foot-name">Grounded Studio</span></a>
+            <div style="display:flex;gap:22px;flex-wrap:wrap;align-items:center;justify-content:center"><a href="../games/circuit-trace.html" style="color:#64748b;text-decoration:none;font-size:.8rem">Circuit Trace</a><a href="../freshgarant.html" style="color:#64748b;text-decoration:none;font-size:.8rem">FreshGarant</a><a href="../buildexact.html" style="color:#64748b;text-decoration:none;font-size:.8rem">BuildExact</a><a href="../kwispelboek.html" style="color:#64748b;text-decoration:none;font-size:.8rem">Kwispelboek</a><a href="../about.html" style="color:#64748b;text-decoration:none;font-size:.8rem">About</a><a href="../contact.html" style="color:#64748b;text-decoration:none;font-size:.8rem">Contact</a><a href="../privacy.html" style="color:#64748b;text-decoration:none;font-size:.8rem">Privacy</a></div>
+            <span style="font-size:.75rem;color:#334155">© 2026 Grounded Studio</span>
+        </div>
+    </div>
+</footer>
+<script>var rp=document.getElementById('read-progress');window.addEventListener('scroll',function(){var s=document.documentElement;rp.style.width=(s.scrollTop/(s.scrollHeight-s.clientHeight)*100)+'%';},{passive:true});</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cdf3c759a2fe471dbfebf7881448bf17"}'></script>
+</body>
+</html>
