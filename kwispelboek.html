@@ -554,7 +554,7 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
                 <img src="assets/screen-kb2-profile.webp" class="app-screenshot" alt="Kwispelboek pet profile with the tabs Care, Health and Passport" width="240" height="500" loading="lazy" decoding="async">
             </div>
             <div class="phone-item center">
-                <img src="assets/screen-kb2-today.webp" class="app-screenshot" alt="Kwispelboek Today screen with progress ring and what to do now" width="240" height="500" loading="lazy" decoding="async">
+                <img src="assets/screen-kb2-today.webp" class="app-screenshot" alt="Kwispelboek Today screen with what is still to do and the daily routine" width="240" height="500" loading="lazy" decoding="async">
             </div>
             <div class="phone-item side right">
                 <img src="assets/screen-kb2-health.webp" class="app-screenshot" alt="Kwispelboek health tab with weight chart and vet" width="240" height="500" loading="lazy" decoding="async">
@@ -649,7 +649,7 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
             <div class="feat-card a-fade" style="transition-delay:0.38s">
                 <div class="feat-ico">🎆</div>
                 <h3><span data-i18n="feat.season.title">Seasonal tips</span></h3>
-                <p data-i18n="feat.season.desc">Timely tips from Kwispel for fireworks around New Year, ticks in spring and heat in summer, with one reminder at the start of each season.</p>
+                <p data-i18n="feat.season.desc">Timely tips from Kwispel for fireworks (with an extra heads-up on New Year's Eve), Christmas, Easter, the clock change, ticks, oak processionary caterpillars and heat.</p>
             </div>
             <div class="feat-card a-fade" style="transition-delay:0.40s">
                 <div class="feat-ico">🌈</div>
@@ -663,8 +663,8 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
             </div>
             <div class="feat-card a-fade" style="transition-delay:0.44s">
                 <div class="feat-ico">🪄</div>
-                <h3><span data-i18n="feat.plan.title">A care plan in one tap</span></h3>
-                <p data-i18n="feat.plan.desc">New pet? Pick the species and Wagbook sets up deworming, fleas, vaccinations and the daily routine. Change whatever doesn&#x27;t fit.</p>
+                <h3><span data-i18n="feat.plan.title">A care plan in a few questions</span></h3>
+                <p data-i18n="feat.plan.desc">New pet? Kwispel asks a few quick questions and sets up deworming, fleas, vaccinations and the daily routine. Change whatever doesn&#x27;t fit.</p>
             </div>
             <div class="feat-card a-fade" style="transition-delay:0.44s">
                 <div class="feat-ico">📦</div>
@@ -679,7 +679,7 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
             <div class="feat-card a-fade" style="transition-delay:0.44s">
                 <div class="feat-ico">🍽️</div>
                 <h3><span data-i18n="feat.routine.title">Daily routine</span></h3>
-                <p data-i18n="feat.routine.desc">Food, walks and the litter box at set times, with a heads-up when it&#x27;s time: tap Done in the notification. Everyone at home sees who already fed the dog, and every day all done earns a paw.</p>
+                <p data-i18n="feat.routine.desc">Food, walks and the litter box as a row of bubbles on Today: tap a circle when it&#x27;s done, or tap Done in the notification. The whole day has its own page, and everyone at home sees who already fed the dog.</p>
             </div>
             <div class="feat-card a-fade" style="transition-delay:0.44s">
                 <div class="feat-ico">🗓️</div>
@@ -1062,15 +1062,15 @@ const T = {
         "feat.onthisday.title": "On this day",
         "feat.onthisday.desc": "What was your buddy up to a year ago? A monthly photo, diary note or vet visit from the same day in an earlier year appears on Today.",
         "feat.season.title": "Seasonal tips",
-        "feat.season.desc": "Timely tips from Kwispel for fireworks around New Year, ticks in spring and heat in summer, with one reminder at the start of each season.",
+        "feat.season.desc": "Timely tips from Kwispel for fireworks (with an extra heads-up on New Year's Eve), Christmas, Easter, the clock change, ticks, oak processionary caterpillars and heat.",
         "feat.memory.title": "In loving memory",
         "feat.memory.desc": "Has your pet passed away? Keep them in memory: reminders stop, and they get a calm page with your own words, photos and diary.",
         "feat.household.title": "Share with your household",
         "feat.household.desc": "Link your partner's or housemate's phone. What one of you ticks off, the other sees too. Encrypted, no account.",
         "feat.routine.title": "Daily routine",
-        "feat.routine.desc": "Food, walks and the litter box at set times, with a heads-up when it's time: tap Done in the notification. Everyone at home sees who already fed the dog, and every day all done earns a paw.",
-        "feat.plan.title": "A care plan in one tap",
-        "feat.plan.desc": "New pet? Pick the species and Wagbook sets up deworming, fleas, vaccinations and the daily routine. Change whatever doesn't fit.",
+        "feat.routine.desc": "Food, walks and the litter box as a row of bubbles on Today: tap a circle when it's done, or tap Done in the notification. The whole day has its own page, and everyone at home sees who already fed the dog.",
+        "feat.plan.title": "A care plan in a few questions",
+        "feat.plan.desc": "New pet? Kwispel asks a few quick questions and sets up deworming, fleas, vaccinations and the daily routine. Change whatever doesn't fit.",
         "feat.supply.title": "Supply",
         "feat.supply.desc": "Keep track of how many tablets or pipettes you have at home. Kwispel counts down and lets you know in time when it's almost gone.",
         "feat.film.title": "Growth film",
@@ -1211,15 +1211,15 @@ const T = {
         "feat.onthisday.title": "Op deze dag",
         "feat.onthisday.desc": "Wat deed je maatje een jaar geleden? Op Vandaag verschijnt vanzelf een maandfoto, dagboeknotitie of bezoek van dezelfde dag in een eerder jaar.",
         "feat.season.title": "Seizoenstips",
-        "feat.season.desc": "Op tijd tips van Kwispel voor vuurwerk rond de jaarwisseling, teken in het voorjaar en hitte in de zomer, met één melding aan het begin van elk seizoen.",
+        "feat.season.desc": "Op tijd tips van Kwispel voor vuurwerk (met een extra seintje op oudejaarsdag), kerst, Pasen, de klokwissel, teken, de eikenprocessierups en hitte.",
         "feat.memory.title": "In herinnering",
         "feat.memory.desc": "Is je dier overleden? Zet het in herinnering: de meldingen stoppen, en er komt een rustige pagina met je eigen woorden, foto's en dagboek.",
         "feat.household.title": "Samen bijhouden",
         "feat.household.desc": "Koppel de telefoon van je partner of huisgenoot. Wat de één afvinkt, ziet de ander ook. Versleuteld, zonder account.",
         "feat.routine.title": "Dagelijkse routine",
-        "feat.routine.desc": "Eten, uitlaten en de kattenbak op vaste tijden, met een seintje als het tijd is: tik op Gedaan in de melding. Je huisgenoten zien wie er al gevoerd heeft, en elke dag alles gedaan levert een pootje op.",
-        "feat.plan.title": "Een zorgplan in één tik",
-        "feat.plan.desc": "Nieuw dier? Kies de diersoort en Kwispelboek zet ontworming, vlooien, vaccinaties en de dagelijkse routine klaar. Pas aan wat niet klopt.",
+        "feat.routine.desc": "Eten, uitlaten en de kattenbak als een rij bubbels op Vandaag: tik op een rondje als het gedaan is, of op Gedaan in de melding. De hele dag staat op een eigen pagina, en je huisgenoten zien wie er al gevoerd heeft.",
+        "feat.plan.title": "Een zorgplan in een paar vragen",
+        "feat.plan.desc": "Nieuw dier? Kwispel stelt een paar korte vragen en zet ontworming, vlooien, vaccinaties en de dagelijkse routine klaar. Pas aan wat niet klopt.",
         "feat.supply.title": "Voorraad",
         "feat.supply.desc": "Houd bij hoeveel tabletten of pipetten je nog in huis hebt. Kwispel telt af en geeft op tijd een seintje als het bijna op is.",
         "feat.film.title": "Groeifilmpje",
