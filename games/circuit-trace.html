@@ -235,6 +235,12 @@
         .video-sub { color:var(--muted); font-size:1rem; margin-bottom:28px; }
         .video-frame { position:relative; padding-top:56.25%; border-radius:20px; overflow:hidden; box-shadow:0 20px 60px var(--fl-glow); border:1px solid rgba(129,140,248,.2); }
         .video-frame iframe { position:absolute; top:0; left:0; width:100%; height:100%; border:0; }
+        .video-frame { background:radial-gradient(ellipse 70% 60% at 50% 45%,rgba(129,140,248,.28) 0%,rgba(6,6,10,.95) 75%); }
+        .vid-play { position:absolute; inset:0; width:100%; height:100%; display:flex; align-items:center; justify-content:center; background:transparent; border:0; cursor:pointer; }
+        .vid-play span { width:78px; height:78px; border-radius:50%; background:var(--fl); display:flex; align-items:center; justify-content:center; box-shadow:0 10px 40px var(--fl-glow); transition:transform .2s; }
+        .vid-play:hover span, .vid-play:focus-visible span { transform:scale(1.08); }
+        .vid-play svg { width:30px; height:30px; margin-left:5px; }
+        .vid-note { margin-top:14px; font-size:.8rem; opacity:.65; }
         .editor-section { padding:60px 0 100px; position:relative; }
         .editor-section::before { content:''; position:absolute; inset:0; pointer-events:none; background:radial-gradient(ellipse 60% 50% at 30% 50%,rgba(129,140,248,.08) 0%,transparent 70%); }
         .editor-wrap { display:grid; grid-template-columns:1fr 300px; gap:72px; align-items:center; position:relative; z-index:1; }
@@ -504,14 +510,12 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
         <div class="video-label" data-i18n="video.label">▶ See it in action</div>
         <h2 class="video-title" data-i18n="video.title">Watch Circuit Trace in under 3 minutes</h2>
         <p class="video-sub" data-i18n="video.sub">Nine puzzle modes, the 3D Cube and the puzzle creator — fill every cell without crossing paths.</p>
-        <div class="video-frame">
-            <iframe
-                src="https://www.youtube-nocookie.com/embed/3iQXJ1n7Y-M?rel=0"
-                title="Circuit Trace: Flow Puzzle – 9 Puzzle Modes, 3D Cube &amp; Puzzle Creator"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowfullscreen></iframe>
+        <div class="video-frame" id="ctVideo">
+            <button class="vid-play" type="button" data-yt="3iQXJ1n7Y-M" aria-label="Play video: Circuit Trace in under 3 minutes">
+                <span><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+            </button>
         </div>
+        <p class="vid-note" data-i18n="video.note">The video loads from YouTube (privacy-enhanced mode) only when you press play.</p>
     </div>
 </div>
 
@@ -977,6 +981,7 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
             'video.label': "▶ See it in action",
             'video.title': "Watch Circuit Trace in under 3 minutes",
             'video.sub': "Nine puzzle modes, the 3D Cube and the puzzle creator — fill every cell without crossing paths.",
+            'video.note': "The video loads from YouTube (privacy-enhanced mode) only when you press play.",
             'nav.apps':        'Apps',
             'nav.games':       'Games',
             'nav.games_ct':    'Circuit Trace',
@@ -1091,6 +1096,7 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
             'video.label': "▶ Bekijk het in actie",
             'video.title': "Bekijk Circuit Trace in nog geen 3 minuten (Engelstalig)",
             'video.sub': "Negen puzzelmodi, de 3D Cube en de puzzelmaker — vul elk vakje zonder dat paden kruisen.",
+            'video.note': "De video laadt pas van YouTube (privacymodus) als je op afspelen drukt.",
             'nav.apps':        'Apps',
             'nav.games':       'Games',
             'nav.games_ct':    'Circuit Trace',
@@ -1223,6 +1229,22 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
     }
     applyLang(lang);
     document.querySelectorAll('.lang-btn').forEach(b => b.addEventListener('click', () => applyLang(b.dataset.lang)));
+
+    // Video: the YouTube player (heavy JS) only loads after a click.
+    (function () {
+        var b = document.querySelector('#ctVideo .vid-play');
+        if (!b) return;
+        b.addEventListener('click', function () {
+            var f = document.createElement('iframe');
+            f.src = 'https://www.youtube-nocookie.com/embed/' + b.getAttribute('data-yt') + '?autoplay=1&rel=0';
+            f.title = 'Circuit Trace: Flow Puzzle – 9 Puzzle Modes, 3D Cube & Puzzle Creator';
+            f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+            f.allowFullscreen = true;
+            var w = document.getElementById('ctVideo');
+            w.innerHTML = '';
+            w.appendChild(f);
+        });
+    })();
 </script>
 <script src="/assets/brand.js?v=20261128" defer></script>
 <script src="/assets/xmas.js?v=20261214" defer></script>
