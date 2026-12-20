@@ -55,7 +55,7 @@
     "applicationCategory": "LifestyleApplication",
     "operatingSystem": "Android",
     "description": "Kwispelboek (Wagbook) keeps vaccinations, deworming, medication, the daily routine, vet visits and weight for all your pets in one place, with reminders. No account needed; data lives on your phone. Free on Google Play for Android.",
-    "featureList": "Reminders on time, A cheerful Today screen, Calendar, Home screen widgets with tick-off, Party cards, Share with your household, Food list, Collar QR, Kwispel noticed something, Medication & courses, Vet visits & costs, Weight chart, Timeline per pet, Diary & monthly photo, Year in review, First aid, On this day, Seasonal tips, In loving memory, Dogs, cats, rabbits, birds, PDF for the vet, Scan the pet passport, Backup in one file, Private by design, Dutch & English",
+    "featureList": "Smart tag with location alerts, Symptom tracker with patterns, Reminders on time, A cheerful Today screen, Calendar, Home screen widgets with tick-off, Party cards, Share with your household, Food list, Collar QR, Kwispel noticed something, Medication & courses, Vet visits & costs, Weight chart, Timeline per pet, Diary & monthly photo, Year in review, First aid, On this day, Seasonal tips, In loving memory, Dogs, cats, rabbits, birds, PDF for the vet, Scan the pet passport, Backup in one file, Private by design, Dutch & English",
     "offers": [
         {
             "@type": "Offer",
@@ -706,6 +706,21 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
                 <h3><span data-i18n="feat.tag.title">Collar QR</span></h3>
                 <p data-i18n="feat.tag.desc">A QR sticker for the tag. Whoever finds your pet scans it with any phone camera and can call you straight away.</p>
             </div>
+            <div class="feat-card a-fade" style="transition-delay:0.48s">
+                <div class="feat-ico">📍</div>
+                <h3><span data-i18n="feat.smarttag.title">Smart tag</span> <span class="pro-badge" style="background:#FFB627;color:#1C2B36" data-i18n="feat.smarttag.badge">NEW</span></h3>
+                <p data-i18n-html="feat.smarttag.desc">Whoever finds your pet scans the tag or holds their phone to it and sees your pet's photo and how to reach you. Share the location and you get an alert with the spot on the map. The ready-made tag is coming soon. <a href="https://wagbook.app/smart-tag/" style="color:var(--vg)">How it works →</a></p>
+            </div>
+            <div class="feat-card a-fade" style="transition-delay:0.5s">
+                <div class="feat-ico">🩺</div>
+                <h3><span data-i18n="feat.symptoms.title">Symptom tracker</span></h3>
+                <p data-i18n="feat.symptoms.desc">Vomiting, itching or limping? Log it in a few taps and see it all in a calendar. The same symptom several times in a week? Kwispel tells you.</p>
+            </div>
+            <div class="feat-card a-fade" style="transition-delay:0.5s">
+                <div class="feat-ico">🔎</div>
+                <h3><span data-i18n="feat.patterns.title">Patterns and a vet report</span> <span class="pro-badge">PRO</span></h3>
+                <p data-i18n="feat.patterns.desc">Kwispel looks for patterns, like itching after a new food or vomiting mostly in the morning, and turns them into a report for the vet.</p>
+            </div>
             <div class="feat-card a-fade" style="transition-delay:0.52s">
                 <div class="feat-ico">🔍</div>
                 <h3><span data-i18n="feat.insight.title">Kwispel noticed something</span></h3>
@@ -1085,6 +1100,13 @@ const T = {
         "feat.food.desc": "See how many days the bag of food lasts and get a heads-up in time to buy more.",
         "feat.tag.title": "Collar QR",
         "feat.tag.desc": "A QR sticker for the tag. Whoever finds your pet scans it with any phone camera and can call you straight away.",
+        "feat.smarttag.title": "Smart tag",
+        "feat.smarttag.badge": "NEW",
+        "feat.smarttag.desc": "Whoever finds your pet scans the tag or holds their phone to it and sees your pet's photo and how to reach you. Share the location and you get an alert with the spot on the map. The ready-made tag is coming soon. <a href=\"https://wagbook.app/smart-tag/\" style=\"color:var(--vg)\">How it works →</a>",
+        "feat.symptoms.title": "Symptom tracker",
+        "feat.symptoms.desc": "Vomiting, itching or limping? Log it in a few taps and see it all in a calendar. The same symptom several times in a week? Kwispel tells you.",
+        "feat.patterns.title": "Patterns and a vet report",
+        "feat.patterns.desc": "Kwispel looks for patterns, like itching after a new food or vomiting mostly in the morning, and turns them into a report for the vet.",
         "feat.insight.title": "Kwispel noticed something",
         "feat.insight.desc": "A calm heads-up when the weight changes noticeably or the yearly check-up is due. Worked out on your phone.",
         "feat.pdf.title": "PDF for the vet",
@@ -1234,6 +1256,13 @@ const T = {
         "feat.food.desc": "Zie hoeveel dagen de zak voer nog meegaat en krijg op tijd een seintje om nieuw voer te halen.",
         "feat.tag.title": "Halsband-QR",
         "feat.tag.desc": "Een QR-sticker voor de penning. Wie je dier vindt, scant hem met een gewone telefooncamera en kan je meteen bellen.",
+        "feat.smarttag.title": "Slimme penning",
+        "feat.smarttag.badge": "NIEUW",
+        "feat.smarttag.desc": "Wie je dier vindt, scant de penning of houdt de telefoon ertegen en ziet de foto van je dier en hoe je bereikbaar bent. Deelt de vinder de locatie, dan krijg jij een melding met de plek op de kaart. De kant-en-klare penning komt binnenkort. <a href=\"https://kwispelboek.app/penning/\" style=\"color:var(--vg)\">Zo werkt het →</a>",
+        "feat.symptoms.title": "Klachtenmonitor",
+        "feat.symptoms.desc": "Braken, jeuk of mank lopen? Noteer het in een paar tikken en zie alles in een kalender. Vaker dezelfde klacht in een week? Kwispel zegt het je.",
+        "feat.patterns.title": "Patronen en verslag voor de dierenarts",
+        "feat.patterns.desc": "Kwispel zoekt naar patronen, zoals jeuk na nieuw voer of braken vooral ’s ochtends, en maakt er een verslag van voor de dierenarts.",
         "feat.insight.title": "Kwispel merkt iets op",
         "feat.insight.desc": "Een rustig seintje als het gewicht opvallend verandert of de jaarlijkse controle eraan komt. Uitgerekend op je telefoon.",
         "feat.pdf.title": "PDF voor de dierenarts",
