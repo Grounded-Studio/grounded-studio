@@ -87,13 +87,13 @@
     {
         "@context": "https://schema.org",
         "@type": "VideoObject",
-        "name": "BuildExact: Construction Calculators, Quotes & Invoices in One Free App",
-        "description": "Six things BuildExact does for contractors and DIY: work out tiles and fence posts, write a quote on site, send a payment reminder, see what you earned this week and pick from 25 construction calculators.",
-        "thumbnailUrl": "https://i.ytimg.com/vi/OyRu-W6PEFg/maxresdefault.jpg",
-        "uploadDate": "2026-11-23T15:19:04-08:00",
-        "duration": "PT1M14S",
-        "embedUrl": "https://www.youtube-nocookie.com/embed/OyRu-W6PEFg",
-        "contentUrl": "https://www.youtube.com/watch?v=OyRu-W6PEFg",
+        "name": "BuildExact – The Construction App for Contractors | Measure, Calculate, Quote (Trailer)",
+        "description": "Measure, calculate, quote: BuildExact puts the whole job on your phone. 25 construction calculators, a spirit level and ruler, projects with a material list, quotes and work orders as PDF with your logo, client signatures on site, invoices with payment reminders and a My Day overview.",
+        "thumbnailUrl": "https://buildexact.app/assets/video/trailer-en-1280.webp",
+        "uploadDate": "2026-12-20T17:41:48-08:00",
+        "duration": "PT2M2S",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/6YdBymWZhRA",
+        "contentUrl": "https://www.youtube.com/watch?v=6YdBymWZhRA",
         "publisher": { "@type": "Organization", "name": "Grounded Studio", "logo": { "@type": "ImageObject", "url": "https://grounded-studio.app/assets/logo-gs.png" } }
     }
     </script>
@@ -604,12 +604,14 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
 <div class="video-section">
     <div class="video-wrap a-fade">
         <div class="video-label" data-i18n="video.label">▶ See it in action</div>
-        <h2 class="video-title" data-i18n="video.title">Watch BuildExact in just over a minute</h2>
-        <p class="video-sub" data-i18n="video.sub">Tiles, fences, quotes, payment reminders and 25 calculators — six things BuildExact does for you.</p>
+        <h2 class="video-title" data-i18n="video.title">Measure. Calculate. Quote. The trailer</h2>
+        <p class="video-sub" data-i18n="video.sub">25 calculators, a spirit level, projects, quotes and work orders with your logo, invoices with reminders and My Day, in two minutes.</p>
         <div class="video-frame">
-            <iframe
-                src="https://www.youtube-nocookie.com/embed/OyRu-W6PEFg?rel=0"
-                title="BuildExact: Construction Calculators, Quotes &amp; Invoices in One Free App"
+            <iframe id="bxVideo"
+                src="https://www.youtube-nocookie.com/embed/6YdBymWZhRA?rel=0"
+                data-en="https://www.youtube-nocookie.com/embed/6YdBymWZhRA?rel=0"
+                data-nl="https://www.youtube-nocookie.com/embed/cF23Sy6W2uQ?rel=0"
+                title="BuildExact trailer: measure, calculate, quote"
                 loading="lazy"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowfullscreen></iframe>
@@ -1170,8 +1172,8 @@ if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
 const T = {
     en: {
         'video.label': "▶ See it in action",
-        'video.title': "Watch BuildExact in just over a minute",
-        'video.sub': "Tiles, fences, quotes, payment reminders and 25 calculators — six things BuildExact does for you.",
+        'video.title': "Measure. Calculate. Quote. The trailer",
+        'video.sub': "25 calculators, a spirit level, projects, quotes and work orders with your logo, invoices with reminders and My Day, in two minutes.",
         'nav.freshgarant': 'FreshGarant',
         'nav.buildexact':  'BuildExact',
         'nav.calcs':       '🧮 Calculators',
@@ -1330,8 +1332,8 @@ const T = {
     },
     nl: {
         'video.label': "▶ Bekijk het in actie",
-        'video.title': "Bekijk BuildExact in ruim een minuut (Engelstalig)",
-        'video.sub': "Tegels, schuttingen, offertes, betalingsherinneringen en 25 calculators — zes dingen die BuildExact voor je doet.",
+        'video.title': "Meten. Rekenen. Offerte. De trailer",
+        'video.sub': "25 calculators, een waterpas, projecten, offertes en werkbonnen met jouw logo, facturen met herinnering en Mijn dag, in twee minuten.",
         'nav.freshgarant': 'FreshGarant',
         'nav.buildexact':  'BuildExact',
         'nav.calcs':       '🧮 Calculators',
@@ -1499,6 +1501,8 @@ function applyLang(l, animate) {
     const dict = T[l];
     const run = () => {
         document.documentElement.lang = l;
+        const bv = document.getElementById('bxVideo');
+        if (bv && bv.dataset[l] && bv.getAttribute('src') !== bv.dataset[l]) bv.setAttribute('src', bv.dataset[l]);
         document.querySelectorAll('[data-i18n]').forEach(el => {
             if (dict[el.dataset.i18n]) el.textContent = dict[el.dataset.i18n];
         });
