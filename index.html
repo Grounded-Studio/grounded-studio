@@ -1605,19 +1605,19 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
     <a href="#games" class="mobile-cta mobile-nav-link" data-i18n="nav.cta">Our Apps</a>
 </div>
 
-<!-- ── CIRCUIT TRACE BETA POPUP ─────────────────────────── -->
+<!-- ── TUMBLEPAWNS "COMING SOON" POPUP (was the Circuit Trace popup) ── -->
 <div class="ct-popup" id="ctPopup" role="dialog" aria-modal="true" aria-labelledby="ctPopupTitle" aria-hidden="true">
     <div class="ct-popup-backdrop"></div>
     <div class="ct-popup-card">
         <button class="ct-popup-close" id="ctPopupClose" aria-label="Close">✕</button>
         <div class="ct-popup-icon">
-            <img src="assets/icon-ct.webp" alt="Circuit Trace icon" width="72" height="72" onerror="this.style.display='none'" decoding="async">
+            <img src="assets/icon-tp.webp" alt="Tumblepawns icon" width="72" height="72" onerror="this.style.display='none'" decoding="async">
         </div>
-        <div class="ct-popup-badge" data-i18n="ctp.badge">✅ Live on Google Play</div>
-        <h3 class="ct-popup-title" id="ctPopupTitle" data-i18n="ctp.title">Circuit Trace is live</h3>
-        <p class="ct-popup-desc" data-i18n="ctp.desc">700+ puzzles across 7 level packs — plus a built-in Puzzle Editor to build and share your own. Free to play with optional €3.99 Remove Ads.</p>
-        <a href="https://play.google.com/store/apps/details?id=com.game.circuittrace" target="_blank" rel="noopener" class="ct-popup-cta" id="ctPopupCta" data-i18n="ctp.cta">▶ Get it on Google Play</a>
-        <p class="ct-popup-hint" data-i18n="ctp.hint">Opens the Play Store listing. Free download — no account required.</p>
+        <div class="ct-popup-badge" data-i18n="ctp.badge">⏳ Coming soon to Google Play</div>
+        <h3 class="ct-popup-title" id="ctPopupTitle" data-i18n="ctp.title">Our next game: Tumblepawns</h3>
+        <p class="ct-popup-desc" data-i18n="ctp.desc">The classic pawn race, but with cards instead of dice. Swap, bomb, keep a card for later and push your luck. Multiplayer on wifi with up to 4 phones. Coming soon to Google Play.</p>
+        <a href="https://tumblepawns.com/" target="_blank" rel="noopener" class="ct-popup-cta" id="ctPopupCta" data-i18n="ctp.cta" style="background:linear-gradient(135deg,#1d62d6,#5ccbff);box-shadow:0 10px 30px rgba(92,203,255,.35)">Discover Tumblepawns →</a>
+        <p class="ct-popup-hint" data-i18n="ctp.hint">Opens tumblepawns.com. Free on Android, coming soon.</p>
         <button class="ct-popup-later" id="ctPopupLater" data-i18n="ctp.later">Maybe later</button>
     </div>
 </div>
@@ -2583,11 +2583,11 @@ const T = {
         'faq.act2':     "Circuit Trace is free with ads that appear only between campaign levels — never during gameplay. If you'd prefer a cleaner run, there's an optional one-time €3.99 Remove Ads IAP that removes every ad forever. Rewarded ads (optional, player-initiated) let you unlock Undo and Hint for free without the IAP.",
         'faq.qct3':     'Can I build my own Circuit Trace puzzles?',
         'faq.act3':     'Yes — Circuit Trace includes a built-in Puzzle Editor. You pick a grid size (5×5, 6×6, 7×7 or 8×8), place up to 5 colour pairs, optionally add one-way diodes with per-colour locks, and the editor validates whether the puzzle is solvable. Once valid, hit SHARE to generate a short code (format CT-XXXXX-XXXXX-…). Share that code with friends and they can paste it into their own Circuit Trace to play your puzzle. Your creations are saved in a 5-slot library so you can keep tweaking and resharing.',
-        'ctp.badge':    '✅ Live on Google Play',
-        'ctp.title':    'Circuit Trace is live',
-        'ctp.desc':     '700+ puzzles across 7 level packs — Circuit, Classic, Diodes, Portals, Arcade, Labyrinth and 3D Cube. Free to play with optional €3.99 Remove Ads.',
-        'ctp.cta':      '▶ Get it on Google Play',
-        'ctp.hint':     'Opens the Play Store listing. Free download — no account required.',
+        'ctp.badge':    '⏳ Coming soon to Google Play',
+        'ctp.title':    'Our next game: Tumblepawns',
+        'ctp.desc':     'The classic pawn race, but with cards instead of dice. Swap, bomb, keep a card for later and push your luck. Multiplayer on wifi with up to 4 phones. Coming soon to Google Play.',
+        'ctp.cta':      'Discover Tumblepawns →',
+        'ctp.hint':     'Opens tumblepawns.com. Free on Android, coming soon.',
         'ctp.later':    'Maybe later',
     },
     nl: {
@@ -2743,11 +2743,11 @@ const T = {
         'faq.act2':     'Circuit Trace is gratis met ads die alleen tussen campaign levels verschijnen — nooit tijdens gameplay. Als je het schoon wil, is er een optionele eenmalige €3,99 Remove Ads IAP die elke ad voorgoed verwijdert. Rewarded ads (optioneel, door speler zelf gestart) laten je Undo en Hint gratis unlocken zonder de IAP.',
         'faq.qct3':     'Kan ik mijn eigen Circuit Trace puzzels bouwen?',
         'faq.act3':     'Ja — Circuit Trace heeft een ingebouwde Puzzle Editor. Je kiest een bordgrootte (5×5, 6×6, 7×7 of 8×8), plaatst tot 5 kleurparen, voegt optioneel eenrichtings-diodes toe met kleur-locks per diode, en de editor controleert of de puzzel oplosbaar is. Zodra geldig, tik DELEN om een korte code te genereren (format CT-XXXXX-XXXXX-…). Deel die code met vrienden en zij kunnen hem in hun eigen Circuit Trace plakken om je puzzel te spelen. Je creaties worden bewaard in een 5-slot bibliotheek zodat je kunt blijven tweaken en opnieuw delen.',
-        'ctp.badge':    '✅ Live op Google Play',
-        'ctp.title':    'Circuit Trace is live',
-        'ctp.desc':     '700+ puzzels over 7 levelpakketten — Circuit, Classic, Diodes, Portals, Arcade, Labyrinth en 3D Cube. Gratis te spelen met optionele €3,99 Remove Ads.',
-        'ctp.cta':      '▶ Download op Google Play',
-        'ctp.hint':     'Opent de Play Store listing. Gratis download — geen account nodig.',
+        'ctp.badge':    '⏳ Binnenkort op Google Play',
+        'ctp.title':    'Onze volgende game: Tumblepawns',
+        'ctp.desc':     'De klassieke pionnenrace, maar met kaarten in plaats van een dobbelsteen. Ruil, bombardeer, bewaar een kaart voor later en pak door. Multiplayer via wifi met tot 4 telefoons. Binnenkort op Google Play.',
+        'ctp.cta':      'Ontdek Tumblepawns →',
+        'ctp.hint':     'Opent tumblepawns.com. Gratis voor Android, binnenkort beschikbaar.',
         'ctp.later':    'Misschien later',
     }
 };
@@ -2823,28 +2823,28 @@ document.querySelectorAll('.faq-item .faq-q').forEach(btn => {
     });
 });
 
-/* ── Circuit Trace "live now" download popup ──────── */
+/* ── Tumblepawns "coming soon" popup ──────── */
 (function() {
     const popup = document.getElementById('ctPopup');
     if (!popup) return;
-    if (localStorage.getItem('ct-live-popup-seen') === '1') return;
+    if (localStorage.getItem('tp-soon-popup-seen') === '1') return;
 
     const close = document.getElementById('ctPopupClose');
     const later = document.getElementById('ctPopupLater');
     const cta   = document.getElementById('ctPopupCta');
 
-    cta.href = 'https://play.google.com/store/apps/details?id=com.game.circuittrace';
+    cta.href = 'https://tumblepawns.com/';
     cta.target = '_blank';
     cta.rel = 'noopener';
 
     function dismiss() {
         popup.classList.remove('visible');
         setTimeout(() => { popup.classList.remove('open'); popup.setAttribute('aria-hidden', 'true'); }, 380);
-        localStorage.setItem('ct-live-popup-seen', '1');
+        localStorage.setItem('tp-soon-popup-seen', '1');
     }
     close.addEventListener('click', dismiss);
     later.addEventListener('click', dismiss);
-    cta.addEventListener('click', () => { localStorage.setItem('ct-live-popup-seen', '1'); });
+    cta.addEventListener('click', () => { localStorage.setItem('tp-soon-popup-seen', '1'); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && popup.classList.contains('open')) dismiss(); });
 
     setTimeout(() => {
