@@ -1460,6 +1460,7 @@
         .tp-tilt { transform:perspective(1100px) rotateY(12deg) rotateX(4deg); animation:floatBX 7s ease-in-out infinite; animation-delay:-2.5s; }
         .tp-tilt::before { background:linear-gradient(145deg,rgba(92,203,255,.22),rgba(92,203,255,.08)); border:1px solid rgba(92,203,255,.25); box-shadow:0 0 60px rgba(92,203,255,.25),inset 0 1px 0 rgba(255,255,255,.06); }
         .tp-tilt .app-screenshot { height:auto; box-shadow:28px 36px 90px rgba(0,0,0,.7),-6px -6px 30px rgba(0,0,0,.3),0 0 0 1px rgba(255,255,255,.08),0 0 80px rgba(92,203,255,.12); }
+        @media (max-width:700px) { .tp-tilt { transform:perspective(900px) rotateY(6deg) rotateX(2deg); animation:floatBXMob 7s ease-in-out infinite; animation-delay:-3.5s; } }
 
     </style>
 <!-- xp-css:start --><style>.xp{padding:40px 20px;border-top:1px solid rgba(127,127,127,.2);color:inherit;font-family:inherit}
@@ -1847,7 +1848,7 @@ html:not([lang^="nl"]) .xmh [data-l="en"],html[lang^="nl"] .xmh [data-l="nl"]{di
                     </div>
                 </div>
 
-                <div class="s-tag fl a-fade" style="transition-delay:.06s; color:#86efac; background:linear-gradient(90deg,rgba(52,168,83,.14),rgba(66,133,244,.12)); border-color:rgba(52,168,83,.4)">
+                <div class="s-tag fl a-fade" style="transition-delay:.06s; padding:7px 16px; border-radius:100px; border:1px solid; color:#86efac; background:linear-gradient(90deg,rgba(52,168,83,.14),rgba(66,133,244,.12)); border-color:rgba(52,168,83,.4)">
                     <span>●</span>&nbsp;<span data-i18n="fl.tag.text">✅ Live on Google Play</span>
                 </div>
                 <h2 class="s-title a-fade" style="transition-delay:.12s" data-i18n-html="fl.h2">
@@ -1956,7 +1957,7 @@ html:not([lang^="nl"]) .xmh [data-l="en"],html[lang^="nl"] .xmh [data-l="nl"]{di
                     <li class="feat a-left" style="transition-delay:.08s">
                         <div class="feat-ico tp">🃏</div>
                         <div class="feat-body">
-                            <h4><span class="en">76 cards, no dice</span><span class="nl">76 kaarten, geen dobbelsteen</span></h4>
+                            <h4><span class="en">74 cards, no dice</span><span class="nl">74 kaarten, geen dobbelsteen</span></h4>
                             <p><span class="en">Number cards, Swap, Joker, Shield, Bomb and Magnet. Push your luck with a second card, or keep one for the perfect moment.</span><span class="nl">Getalkaarten, Ruil, Joker, Schild, Bom en Magneet. Pak door met een tweede kaart, of bewaar er een voor het perfecte moment.</span></p>
                         </div>
                     </li>
@@ -2006,8 +2007,8 @@ html:not([lang^="nl"]) .xmh [data-l="en"],html[lang^="nl"] .xmh [data-l="nl"]{di
             <div class="phone-wrap a-scale">
                 <div class="screen-glow" style="background:var(--tp)"></div>
                 <div class="tilt-wrap tp-tilt">
-                    <img src="assets/tumblepawns/screen-game-en.webp" class="app-screenshot en" alt="Tumblepawns game board" width="560" height="1213" loading="lazy" decoding="async">
-                    <img src="assets/tumblepawns/screen-game-nl.webp" class="app-screenshot nl" alt="Het spelbord van Tumblepawns" width="560" height="1213" loading="lazy" decoding="async">
+                    <img src="assets/tumblepawns/screen-game-en.webp?v=20261222b" class="app-screenshot en" alt="Tumblepawns game board" width="560" height="1183" loading="lazy" decoding="async">
+                    <img src="assets/tumblepawns/screen-game-nl.webp?v=20261222b" class="app-screenshot nl" alt="Het spelbord van Tumblepawns" width="560" height="1183" loading="lazy" decoding="async">
                 </div>
             </div>
 
@@ -2571,7 +2572,7 @@ const T = {
         'fl.h2':        'Trace the circuit<br><span style="color:var(--fl)">restore the network</span>',
         'fl.desc':      'Circuit Trace is a minimalist logic puzzle: draw one path per colour, cover every cell, restore the circuit. 700+ puzzles across 7 level packs — Circuit, Classic, Diodes, Portals, Arcade, Labyrinth and 3D Cube. New: a player rank with 50 ranks, daily quests, monthly events, the Power Grid city and pack mastery. Free on Google Play.',
         'fl.f1.h':      '700 puzzles · 7 packs',
-        'fl.f1.p':      'Circuit Trace, Classic (pure flow), Diodes (one-way), Portals (teleport), Arcade (mastery), Labyrinth (shaped boards &amp; walls) and 3D Cube (all six sides of a cube) — 100 puzzles each.',
+        'fl.f1.p':      'Circuit Trace, Classic (pure flow), Diodes (one-way), Portals (teleport), Arcade (mastery), Labyrinth (shaped boards & walls) and 3D Cube (all six sides of a cube) — 100 puzzles each.',
         'fl.f2.h':      'Daily · Weekly · Time Trial',
         'fl.f2.p':      'Daily Challenge, six Weekly Puzzles per week, 60-second Time Trial — plus infinite Endless mode.',
         'fl.f3.h':      'Google Play Games',
@@ -2727,7 +2728,7 @@ const T = {
         'fl.h2':        'Verbind het circuit<br><span style="color:var(--fl)">herstel het netwerk</span>',
         'fl.desc':      'Circuit Trace is een minimalistische logica-puzzel: teken één pad per kleur, bedek elke cel, herstel het circuit. 700+ puzzels over 7 levelpakketten — Circuit, Classic, Diodes, Portals, Arcade, Labyrinth en 3D Cube. Nieuw: een eigen rang met 50 rangen, dagopdrachten, maand-events, het Stroomnet en meesterschap. Gratis op Google Play.',
         'fl.f1.h':      '700 puzzels · 7 pakketten',
-        'fl.f1.p':      'Circuit Trace, Classic (pure flow), Diodes (eenrichting), Portals (teleport), Arcade (mastery), Labyrinth (vormen &amp; muren) en 3D Cube (alle zes de zijden van een kubus) — 100 puzzels per pakket.',
+        'fl.f1.p':      'Circuit Trace, Classic (pure flow), Diodes (eenrichting), Portals (teleport), Arcade (mastery), Labyrinth (vormen & muren) en 3D Cube (alle zes de zijden van een kubus) — 100 puzzels per pakket.',
         'fl.f2.h':      'Daily · Weekly · Time Trial',
         'fl.f2.p':      'Dagelijkse Challenge, zes Wekelijkse Puzzels per week, 60-seconden Time Trial — plus oneindige Endless mode.',
         'fl.f3.h':      'Google Play Games',
