@@ -1440,7 +1440,7 @@
             .hx2-card { left:0; right:0; margin:0 auto; width:max-content; bottom:-30px; min-width:0; padding:9px 12px 9px 9px; } .hx2-card img { width:34px; height:34px; flex-basis:34px; }
             .hx2-card strong { font-size:.88rem; } .hx2-card span.t { font-size:.72rem; }
         }
-        /* Tumblepawns section (coming soon) */
+        /* Tumblepawns section */
         :root { --tp:#5ccbff; }
         html[lang^="nl"] .tp-section .en, html:not([lang^="nl"]) .tp-section .nl { display:none !important; }
         .tp-section::before { content:''; position:absolute; inset:0; pointer-events:none; background:radial-gradient(ellipse 65% 60% at 15% 50%,rgba(92,203,255,.08) 0%,transparent 70%); }
@@ -1453,7 +1453,6 @@
         .tp-tag { display:inline-block; margin-bottom:18px; font-size:.75rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:#fde68a; background:linear-gradient(90deg,rgba(251,188,4,.16),rgba(234,67,53,.14)); border:1px solid rgba(251,188,4,.45); padding:7px 16px; border-radius:100px; }
         .tp-play small span { display:inline !important; font-size:inherit !important; font-weight:600; }
         html[lang^="nl"] .tp-play small .en, html:not([lang^="nl"]) .tp-play small .nl { display:none !important; }
-        .tp-play { opacity:.78; cursor:default; }
         .tp-btn { color:var(--tp); text-decoration:none; font-weight:700; font-size:.9rem; padding:14px 22px; border-radius:12px; border:1px solid rgba(92,203,255,.35); background:rgba(92,203,255,.08); }
         .tp-btn:hover { background:rgba(92,203,255,.18); }
         .tp-btn-site { color:#fff; border-color:rgba(92,203,255,.6); background:rgba(29,98,214,.4); }
@@ -1502,7 +1501,7 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
                         <button class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false"><span data-i18n="nav.games">Games</span><span class="arrow">▾</span></button>
                         <div class="nav-dropdown-menu">
                             <a href="games/circuit-trace.html"><img src="assets/icon-ct.webp" alt="Circuit Trace icon" width="22" height="22" style="border-radius:6px" onerror="this.outerHTML='🧩'" decoding="async"> <span data-i18n="nav.games_ct">Circuit Trace</span></a>
-                            <a href="games/tumblepawns.html"><img src="/assets/icon-tp.webp" alt="Tumblepawns icon" width="22" height="22" style="border-radius:6px" decoding="async"> <span >Tumblepawns <small style="opacity:.65;font-size:.72em;font-weight:700">· soon</small></span></a>
+                            <a href="games/tumblepawns.html"><img src="/assets/icon-tp.webp?v=2" alt="Tumblepawns icon" width="22" height="22" style="border-radius:6px" decoding="async"> <span >Tumblepawns</span></a>
                             <a href="games.html">🎮 <span data-i18n="nav.games_all">All games</span></a>
                         </div>
                     </li>
@@ -1547,8 +1546,8 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
         </li>
         <li>
             <a href="games/tumblepawns.html" class="mobile-nav-link">
-                <img src="/assets/icon-tp.webp" alt="Tumblepawns icon" width="24" height="24" style="border-radius:6px" decoding="async">
-                <span>Tumblepawns <small style="opacity:.65;font-size:.72em;font-weight:700">· soon</small></span>
+                <img src="/assets/icon-tp.webp?v=2" alt="Tumblepawns icon" width="24" height="24" style="border-radius:6px" decoding="async">
+                <span>Tumblepawns</span>
             </a>
         </li>
         <li>
@@ -1614,19 +1613,19 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
     <a href="#games" class="mobile-cta mobile-nav-link" data-i18n="nav.cta">Our Apps</a>
 </div>
 
-<!-- ── TUMBLEPAWNS "COMING SOON" POPUP (was the Circuit Trace popup) ── -->
+<!-- ── TUMBLEPAWNS POPUP (was the Circuit Trace popup) ── -->
 <div class="ct-popup" id="ctPopup" role="dialog" aria-modal="true" aria-labelledby="ctPopupTitle" aria-hidden="true">
     <div class="ct-popup-backdrop"></div>
     <div class="ct-popup-card">
         <button class="ct-popup-close" id="ctPopupClose" aria-label="Close">✕</button>
         <div class="ct-popup-icon">
-            <img src="assets/icon-tp.webp" alt="Tumblepawns icon" width="72" height="72" onerror="this.style.display='none'" decoding="async">
+            <img src="assets/icon-tp.webp?v=2" alt="Tumblepawns icon" width="72" height="72" onerror="this.style.display='none'" decoding="async">
         </div>
-        <div class="ct-popup-badge" data-i18n="ctp.badge">⏳ Coming soon to Google Play</div>
-        <h3 class="ct-popup-title" id="ctPopupTitle" data-i18n="ctp.title">Our next game: Tumblepawns</h3>
-        <p class="ct-popup-desc" data-i18n="ctp.desc">The classic pawn race, but with cards instead of dice. Swap, bomb, keep a card for later and push your luck. Multiplayer on wifi with up to 4 phones. Coming soon to Google Play.</p>
-        <a href="https://tumblepawns.com/" target="_blank" rel="noopener" class="ct-popup-cta" id="ctPopupCta" data-i18n="ctp.cta" style="background:linear-gradient(135deg,#1d62d6,#5ccbff);box-shadow:0 10px 30px rgba(92,203,255,.35)">Discover Tumblepawns →</a>
-        <p class="ct-popup-hint" data-i18n="ctp.hint">Opens tumblepawns.com. Free on Android, coming soon.</p>
+        <div class="ct-popup-badge" data-i18n="ctp.badge">▶ Now on Google Play</div>
+        <h3 class="ct-popup-title" id="ctPopupTitle" data-i18n="ctp.title">Our new game: Tumblepawns</h3>
+        <p class="ct-popup-desc" data-i18n="ctp.desc">The classic pawn race, but with cards instead of dice. Swap, bomb, keep a card for later and push your luck. Multiplayer on wifi with up to 4 phones. Free on Google Play.</p>
+        <a href="https://play.google.com/store/apps/details?id=app.groundedstudio.tumblepawns" target="_blank" rel="noopener" class="ct-popup-cta" id="ctPopupCta" data-i18n="ctp.cta" style="background:linear-gradient(135deg,#1d62d6,#5ccbff);box-shadow:0 10px 30px rgba(92,203,255,.35)">Play free on Google Play →</a>
+        <p class="ct-popup-hint" data-i18n="ctp.hint">Opens Google Play. Free for Android.</p>
         <button class="ct-popup-later" id="ctPopupLater" data-i18n="ctp.later">Maybe later</button>
     </div>
 </div>
@@ -1658,8 +1657,8 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
                         <span data-i18n="nav.games_ct">Circuit Trace</span>
                     </a>
                     <a href="#tumblepawns" class="pill fl" style="border-color:rgba(92,203,255,.35);color:#5ccbff">
-                        <img src="assets/icon-tp.webp" class="pill-img" alt="Tumblepawns" decoding="async">
-                        <span>Tumblepawns <small style="opacity:.7;font-weight:700">· soon</small></span>
+                        <img src="assets/icon-tp.webp?v=2" class="pill-img" alt="Tumblepawns" decoding="async">
+                        <span>Tumblepawns</span>
                     </a>
                 </div>
             </div>
@@ -1932,7 +1931,7 @@ html:not([lang^="nl"]) .xmh [data-l="en"],html[lang^="nl"] .xmh [data-l="nl"]{di
 <!-- Section separator -->
 <div class="section-separator"></div>
 
-<!-- ── TUMBLEPAWNS (next game, coming soon) ─────────────── -->
+<!-- ── TUMBLEPAWNS (live on Google Play) ─────────────── -->
 <section class="app-section tp-section" id="tumblepawns">
     <div class="c">
         <div class="app-grid flip">
@@ -1941,7 +1940,7 @@ html:not([lang^="nl"]) .xmh [data-l="en"],html[lang^="nl"] .xmh [data-l="nl"]{di
             <div>
                 <div class="app-icon-badge a-fade">
                     <div class="app-icon-ring tp-ring">
-                        <img src="assets/icon-tp.webp" class="app-icon-img" alt="Tumblepawns icon" width="64" height="64" loading="lazy" decoding="async">
+                        <img src="assets/icon-tp.webp?v=2" class="app-icon-img" alt="Tumblepawns icon" width="64" height="64" loading="lazy" decoding="async">
                     </div>
                     <div class="app-icon-info">
                         <h3>Tumblepawns</h3>
@@ -1949,9 +1948,9 @@ html:not([lang^="nl"]) .xmh [data-l="en"],html[lang^="nl"] .xmh [data-l="nl"]{di
                     </div>
                 </div>
 
-                <div class="a-fade" style="transition-delay:.06s"><span class="tp-tag"><span class="en">⏳ Coming soon to Google Play</span><span class="nl">⏳ Binnenkort op Google Play</span></span></div>
+                <div class="a-fade" style="transition-delay:.06s"><span class="tp-tag"><span class="en">▶ Now on Google Play</span><span class="nl">▶ Nu op Google Play</span></span></div>
                 <h2 class="s-title a-fade" style="transition-delay:.12s"><span class="en">Race home<br><span style="color:var(--tp)">with cards</span></span><span class="nl">Race naar huis<br><span style="color:var(--tp)">met kaarten</span></span></h2>
-                <p class="s-desc a-fade" style="transition-delay:.18s"><span class="en">Tumblepawns is the classic pawn race, but with a deck of cards instead of dice. Swap places, drop bombs, raise shields and knock your rivals back to the start. You choose which pawn moves, so every turn is a small puzzle. Coming soon to Google Play.</span><span class="nl">Tumblepawns is de klassieke pionnenrace, maar met een stapel kaarten in plaats van een dobbelsteen. Ruil van plek, gooi bommen, zet schilden op en sla je tegenstanders terug naar het begin. Jij kiest welke pion loopt, dus elke beurt is een kleine puzzel. Binnenkort op Google Play.</span></p>
+                <p class="s-desc a-fade" style="transition-delay:.18s"><span class="en">Tumblepawns is the classic pawn race, but with a deck of cards instead of dice. Swap places, drop bombs, raise shields and knock your rivals back to the start. You choose which pawn moves, so every turn is a small puzzle. Free on Google Play.</span><span class="nl">Tumblepawns is de klassieke pionnenrace, maar met een stapel kaarten in plaats van een dobbelsteen. Ruil van plek, gooi bommen, zet schilden op en sla je tegenstanders terug naar het begin. Jij kiest welke pion loopt, dus elke beurt is een kleine puzzel. Gratis op Google Play.</span></p>
 
                 <ul class="features">
                     <li class="feat a-left" style="transition-delay:.08s">
@@ -1985,7 +1984,7 @@ html:not([lang^="nl"]) .xmh [data-l="en"],html[lang^="nl"] .xmh [data-l="nl"]{di
                 </ul>
 
                 <div class="cta-row">
-                    <div class="play-btn tp-play a-fade" style="transition-delay:.42s">
+                    <a href="https://play.google.com/store/apps/details?id=app.groundedstudio.tumblepawns" target="_blank" rel="noopener" class="play-btn tp-play a-fade" style="transition-delay:.42s">
                         <svg class="play-svg" viewBox="0 0 24 24" fill="none">
                             <path d="M3.18 23.75c.36.2.78.22 1.15.07l12.5-11.5L13.67 9 3.18 23.75Z" fill="#EA4335"/>
                             <path d="M20.82 10.26a1.5 1.5 0 0 0 0-2.52l-3.17-1.84-3.64 3.35 3.64 3.35 3.17-1.34Z" fill="#FBBC04"/>
@@ -1993,10 +1992,11 @@ html:not([lang^="nl"]) .xmh [data-l="en"],html[lang^="nl"] .xmh [data-l="nl"]{di
                             <path d="M3.18.25C2.49.64 2 1.38 2 2.25v19.5c0 .87.49 1.61 1.18 2l10.49-12L3.18.25Z" fill="#34A853"/>
                         </svg>
                         <div class="play-text">
-                            <small><span class="en">Coming soon to</span><span class="nl">Binnenkort op</span></small>
+                            <small><span class="en">Get it on</span><span class="nl">Ontdek het op</span></small>
                             <span>Google Play</span>
                         </div>
-                    </div>
+                    </a>
+                    <a href="games/tumblepawns.html#video" class="tp-btn a-fade" style="transition-delay:.44s"><span class="en">▶ Watch the trailer</span><span class="nl">▶ Bekijk de trailer</span></a>
                     <a href="games/tumblepawns.html" class="tp-btn a-fade" style="transition-delay:.46s"><span class="en">Game page →</span><span class="nl">Gamepagina →</span></a>
                     <a href="games.html" class="tp-btn a-fade" style="transition-delay:.5s"><span class="en">All games →</span><span class="nl">Alle games →</span></a>
                     <a href="https://tumblepawns.com/" target="_blank" rel="noopener" class="tp-btn tp-btn-site a-fade" style="transition-delay:.54s">🌐 tumblepawns.com →</a>
@@ -2473,7 +2473,7 @@ html:not([lang^="nl"]) .xmh [data-l="en"],html[lang^="nl"] .xmh [data-l="nl"]{di
 </section>
 
 <!-- ── FOOTER ─────────────────────────────────────────── -->
-<!-- xp:start --><section class="xp" aria-label="Apps"><div class="xp-in"><div data-xp-lang="nl"><p class="xp-h">Probeer ook onze andere apps</p><div class="xp-grid"><a class="xp-card" href="https://buildexact.app/nl/"><img src="https://grounded-studio.app/assets/icon-bx.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">BuildExact</span><span class="xp-d">Bouwcalculators, offertes en facturen. Werkt offline.</span></span></a><a class="xp-card" href="https://freshgarant.app/nl/"><img src="https://grounded-studio.app/assets/icon-vg.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">FreshGarant</span><span class="xp-d">Houdbaarheid van je eten bijhouden, met herinnering op tijd.</span></span></a><a class="xp-card" href="https://kwispelboek.app/"><img src="https://grounded-studio.app/assets/icon-kb.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Kwispelboek</span><span class="xp-d">Vaccinaties, medicijnen en dierenarts van je huisdieren op één plek.</span></span></a><a class="xp-card" href="https://circuittrace.app/nl/"><img src="https://grounded-studio.app/assets/icon-ct.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Circuit Trace</span><span class="xp-d">700+ verbind-de-stippen puzzels in 9 spelmodi.</span></span></a><a class="xp-card" href="https://tumblepawns.com/"><img src="https://grounded-studio.app/assets/icon-tp.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Tumblepawns</span><span class="xp-d">Pionnenrace met kaarten. Binnenkort op Google Play.</span></span></a></div><p class="xp-note">Gratis voor Android · <a href="https://grounded-studio.app/">van Grounded Studio</a></p></div><div data-xp-lang="en"><p class="xp-h">Try our other apps</p><div class="xp-grid"><a class="xp-card" href="https://buildexact.app/"><img src="https://grounded-studio.app/assets/icon-bx.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">BuildExact</span><span class="xp-d">Building calculators, quotes and invoices. Works offline.</span></span></a><a class="xp-card" href="https://freshgarant.app/"><img src="https://grounded-studio.app/assets/icon-vg.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">FreshGarant</span><span class="xp-d">Track food expiry dates and get a reminder in time.</span></span></a><a class="xp-card" href="https://wagbook.app/"><img src="https://grounded-studio.app/assets/icon-kb.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Wagbook</span><span class="xp-d">Vaccinations, medication and vet visits for your pets in one place.</span></span></a><a class="xp-card" href="https://circuittrace.app/"><img src="https://grounded-studio.app/assets/icon-ct.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Circuit Trace</span><span class="xp-d">700+ connect-the-dots puzzles in 9 game modes.</span></span></a><a class="xp-card" href="https://tumblepawns.com/"><img src="https://grounded-studio.app/assets/icon-tp.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Tumblepawns</span><span class="xp-d">Pawn race with cards. Coming soon to Google Play.</span></span></a></div><p class="xp-note">Free for Android · <a href="https://grounded-studio.app/">by Grounded Studio</a></p></div></div></section><!-- xp:end -->
+<!-- xp:start --><section class="xp" aria-label="Apps"><div class="xp-in"><div data-xp-lang="nl"><p class="xp-h">Probeer ook onze andere apps</p><div class="xp-grid"><a class="xp-card" href="https://buildexact.app/nl/"><img src="https://grounded-studio.app/assets/icon-bx.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">BuildExact</span><span class="xp-d">Bouwcalculators, offertes en facturen. Werkt offline.</span></span></a><a class="xp-card" href="https://freshgarant.app/nl/"><img src="https://grounded-studio.app/assets/icon-vg.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">FreshGarant</span><span class="xp-d">Houdbaarheid van je eten bijhouden, met herinnering op tijd.</span></span></a><a class="xp-card" href="https://kwispelboek.app/"><img src="https://grounded-studio.app/assets/icon-kb.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Kwispelboek</span><span class="xp-d">Vaccinaties, medicijnen en dierenarts van je huisdieren op één plek.</span></span></a><a class="xp-card" href="https://circuittrace.app/nl/"><img src="https://grounded-studio.app/assets/icon-ct.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Circuit Trace</span><span class="xp-d">700+ verbind-de-stippen puzzels in 9 spelmodi.</span></span></a><a class="xp-card" href="https://tumblepawns.com/"><img src="https://grounded-studio.app/assets/icon-tp.webp?v=2" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Tumblepawns</span><span class="xp-d">Pionnenrace met kaarten. Gratis op Google Play.</span></span></a></div><p class="xp-note">Gratis voor Android · <a href="https://grounded-studio.app/">van Grounded Studio</a></p></div><div data-xp-lang="en"><p class="xp-h">Try our other apps</p><div class="xp-grid"><a class="xp-card" href="https://buildexact.app/"><img src="https://grounded-studio.app/assets/icon-bx.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">BuildExact</span><span class="xp-d">Building calculators, quotes and invoices. Works offline.</span></span></a><a class="xp-card" href="https://freshgarant.app/"><img src="https://grounded-studio.app/assets/icon-vg.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">FreshGarant</span><span class="xp-d">Track food expiry dates and get a reminder in time.</span></span></a><a class="xp-card" href="https://wagbook.app/"><img src="https://grounded-studio.app/assets/icon-kb.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Wagbook</span><span class="xp-d">Vaccinations, medication and vet visits for your pets in one place.</span></span></a><a class="xp-card" href="https://circuittrace.app/"><img src="https://grounded-studio.app/assets/icon-ct.webp" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Circuit Trace</span><span class="xp-d">700+ connect-the-dots puzzles in 9 game modes.</span></span></a><a class="xp-card" href="https://tumblepawns.com/"><img src="https://grounded-studio.app/assets/icon-tp.webp?v=2" alt="" width="48" height="48" loading="lazy" decoding="async"><span><span class="xp-t">Tumblepawns</span><span class="xp-d">Pawn race with cards. Free on Google Play.</span></span></a></div><p class="xp-note">Free for Android · <a href="https://grounded-studio.app/">by Grounded Studio</a></p></div></div></section><!-- xp:end -->
 <footer>
     <div class="c">
         <div class="foot-inner">
@@ -2660,11 +2660,11 @@ const T = {
         'faq.act2':     "Circuit Trace is free with ads that appear only between campaign levels — never during gameplay. If you'd prefer a cleaner run, there's an optional one-time €3.99 Remove Ads IAP that removes every ad forever. Rewarded ads (optional, player-initiated) let you unlock Undo and Hint for free without the IAP.",
         'faq.qct3':     'Can I build my own Circuit Trace puzzles?',
         'faq.act3':     'Yes — Circuit Trace includes a built-in Puzzle Editor. You pick a grid size (5×5, 6×6, 7×7 or 8×8), place up to 5 colour pairs, optionally add one-way diodes with per-colour locks, and the editor validates whether the puzzle is solvable. Once valid, hit SHARE to generate a short code (format CT-XXXXX-XXXXX-…). Share that code with friends and they can paste it into their own Circuit Trace to play your puzzle. Your creations are saved in a 5-slot library so you can keep tweaking and resharing.',
-        'ctp.badge':    '⏳ Coming soon to Google Play',
-        'ctp.title':    'Our next game: Tumblepawns',
-        'ctp.desc':     'The classic pawn race, but with cards instead of dice. Swap, bomb, keep a card for later and push your luck. Multiplayer on wifi with up to 4 phones. Coming soon to Google Play.',
-        'ctp.cta':      'Discover Tumblepawns →',
-        'ctp.hint':     'Opens tumblepawns.com. Free on Android, coming soon.',
+        'ctp.badge':    '▶ Now on Google Play',
+        'ctp.title':    'Our new game: Tumblepawns',
+        'ctp.desc':     'The classic pawn race, but with cards instead of dice. Swap, bomb, keep a card for later and push your luck. Multiplayer on wifi with up to 4 phones. Free on Google Play.',
+        'ctp.cta':      'Play free on Google Play →',
+        'ctp.hint':     'Opens Google Play. Free for Android.',
         'ctp.later':    'Maybe later',
     },
     nl: {
@@ -2816,11 +2816,11 @@ const T = {
         'faq.act2':     'Circuit Trace is gratis met ads die alleen tussen campaign levels verschijnen — nooit tijdens gameplay. Als je het schoon wil, is er een optionele eenmalige €3,99 Remove Ads IAP die elke ad voorgoed verwijdert. Rewarded ads (optioneel, door speler zelf gestart) laten je Undo en Hint gratis unlocken zonder de IAP.',
         'faq.qct3':     'Kan ik mijn eigen Circuit Trace puzzels bouwen?',
         'faq.act3':     'Ja — Circuit Trace heeft een ingebouwde Puzzle Editor. Je kiest een bordgrootte (5×5, 6×6, 7×7 of 8×8), plaatst tot 5 kleurparen, voegt optioneel eenrichtings-diodes toe met kleur-locks per diode, en de editor controleert of de puzzel oplosbaar is. Zodra geldig, tik DELEN om een korte code te genereren (format CT-XXXXX-XXXXX-…). Deel die code met vrienden en zij kunnen hem in hun eigen Circuit Trace plakken om je puzzel te spelen. Je creaties worden bewaard in een 5-slot bibliotheek zodat je kunt blijven tweaken en opnieuw delen.',
-        'ctp.badge':    '⏳ Binnenkort op Google Play',
-        'ctp.title':    'Onze volgende game: Tumblepawns',
-        'ctp.desc':     'De klassieke pionnenrace, maar met kaarten in plaats van een dobbelsteen. Ruil, bombardeer, bewaar een kaart voor later en pak door. Multiplayer via wifi met tot 4 telefoons. Binnenkort op Google Play.',
-        'ctp.cta':      'Ontdek Tumblepawns →',
-        'ctp.hint':     'Opent tumblepawns.com. Gratis voor Android, binnenkort beschikbaar.',
+        'ctp.badge':    '▶ Nu op Google Play',
+        'ctp.title':    'Onze nieuwe game: Tumblepawns',
+        'ctp.desc':     'De klassieke pionnenrace, maar met kaarten in plaats van een dobbelsteen. Ruil, bombardeer, bewaar een kaart voor later en pak door. Multiplayer via wifi met tot 4 telefoons. Gratis op Google Play.',
+        'ctp.cta':      'Speel gratis via Google Play →',
+        'ctp.hint':     'Opent Google Play. Gratis voor Android.',
         'ctp.later':    'Misschien later',
     }
 };
@@ -2896,28 +2896,28 @@ document.querySelectorAll('.faq-item .faq-q').forEach(btn => {
     });
 });
 
-/* ── Tumblepawns "coming soon" popup ──────── */
+/* ── Tumblepawns popup ──────── */
 (function() {
     const popup = document.getElementById('ctPopup');
     if (!popup) return;
-    if (localStorage.getItem('tp-soon-popup-seen') === '1') return;
+    if (localStorage.getItem('tp-live-popup-seen') === '1') return;
 
     const close = document.getElementById('ctPopupClose');
     const later = document.getElementById('ctPopupLater');
     const cta   = document.getElementById('ctPopupCta');
 
-    cta.href = 'https://tumblepawns.com/';
+    cta.href = 'https://play.google.com/store/apps/details?id=app.groundedstudio.tumblepawns';
     cta.target = '_blank';
     cta.rel = 'noopener';
 
     function dismiss() {
         popup.classList.remove('visible');
         setTimeout(() => { popup.classList.remove('open'); popup.setAttribute('aria-hidden', 'true'); }, 380);
-        localStorage.setItem('tp-soon-popup-seen', '1');
+        localStorage.setItem('tp-live-popup-seen', '1');
     }
     close.addEventListener('click', dismiss);
     later.addEventListener('click', dismiss);
-    cta.addEventListener('click', () => { localStorage.setItem('tp-soon-popup-seen', '1'); });
+    cta.addEventListener('click', () => { localStorage.setItem('tp-live-popup-seen', '1'); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && popup.classList.contains('open')) dismiss(); });
 
     setTimeout(() => {
