@@ -11,6 +11,11 @@ Offline-first, no account needed, privacy-friendly.
 
 ---
 
+### 🎲 Tumblepawns: card Ludo race
+A Ludo-style board race without dice: draw a card, swap places, drop a bomb or push your luck. World tour of six cities, a daily challenge, Chaos mode, and local play for 2 to 4 people. Free, made with Godot 4.
+
+[tumblepawns.com](https://tumblepawns.com) · [How to play](https://tumblepawns.com/how-to-play.html) · [Google Play](https://play.google.com/store/apps/details?id=app.groundedstudio.tumblepawns)
+
 ### 🧩 Circuit Trace: neon flow puzzle game
 Connect every pair of dots, never cross a line, fill the whole board. 700+ puzzles, 9 game modes (including a 3D cube, portals and diodes), a daily puzzle, friend duels and a built-in puzzle editor. Made with Godot 4.
 
