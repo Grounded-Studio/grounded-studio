@@ -12,7 +12,7 @@ Offline-first, no account needed, privacy-friendly.
 ---
 
 ### 🎲 Tumblepawns: card Ludo race
-A Ludo-style board race without dice: draw a card, swap places, drop a bomb or push your luck. World tour of six cities, a daily challenge, Chaos mode, and local play for 2 to 4 people. Free, made with Godot 4.
+A Ludo-style board race without dice: draw a card, swap places, drop a bomb or push your luck. World tour of six cities, a daily challenge, Chaos mode, and play for 2 to 4 people: live online, on wifi or on one phone. Free, made with Godot 4.
 
 [tumblepawns.com](https://tumblepawns.com) · [How to play](https://tumblepawns.com/how-to-play.html) · [Google Play](https://play.google.com/store/apps/details?id=app.groundedstudio.tumblepawns)
 
