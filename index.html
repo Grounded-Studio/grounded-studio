@@ -246,7 +246,7 @@
                 "name": "What is Circuit Trace?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Circuit Trace is a minimalist logic puzzle game for Android, live on Google Play. 700+ puzzles across 7 level packs — the main Circuit Trace campaign (100 levels introducing mechanics sector by sector), Classic (pure flow), Diodes (one-way arrows), Portals (teleport), Arcade (all mechanics stacked) and Labyrinth (shaped boards with holes and walls). Plus Endless, Expert preview, Daily Challenge, Weekly Puzzles and 60-second Time Trial. Includes a built-in Puzzle Editor to design your own 5×5 to 8×8 puzzles with diodes and share them with friends via short codes. Google Play Games integration (27 achievements, leaderboards, cloud save). Six languages. Free with optional €3.99 Remove Ads. Since December 2026 it also has a player rank with 50 ranks and rewards you can only earn, daily quests, monthly events, the Power Grid city map and pack mastery."
+                    "text": "Circuit Trace is a minimalist logic puzzle game for Android, live on Google Play. 700+ puzzles across 7 level packs — the main Circuit Trace campaign (100 levels introducing mechanics sector by sector), Classic (pure flow), Diodes (one-way arrows), Portals (teleport), Arcade (all mechanics stacked) and Labyrinth (shaped boards with holes and walls). Plus Endless, Expert preview, Daily Challenge, Weekly Puzzles and 60-second Time Trial. Includes a built-in Puzzle Editor to design your own 5×5 to 8×8 puzzles with diodes and share them with friends via short codes. Google Play Games integration (27 achievements, leaderboards). Six languages. Free with optional €3.99 Remove Ads. Since December 2026 it also has a player rank with 50 ranks and rewards you can only earn, daily quests, monthly events, the Power Grid city map and pack mastery."
                 }
             },
             {
@@ -1741,52 +1741,57 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
     </div>
 </div>
 
-<!-- ── CHRISTMAS (shown 1 Dec - 6 Jan by assets/xmas.js) ── -->
+<!-- ── WIRE DUEL (Circuit Trace local multiplayer) ──────── -->
 <style>
-.xmh{padding:70px 0 20px}
-.xmh [data-l]{display:none}
-html:not([lang^="nl"]) .xmh [data-l="en"],html[lang^="nl"] .xmh [data-l="nl"]{display:revert}
-.xmh-card{position:relative;max-width:980px;margin:0 auto;display:grid;grid-template-columns:1fr 220px;gap:36px;align-items:center;
-  padding:40px 44px;border-radius:26px;overflow:hidden;
-  background:radial-gradient(120% 140% at 0% 0%,rgba(220,50,50,.20),transparent 55%),radial-gradient(120% 140% at 100% 100%,rgba(40,170,90,.22),transparent 55%),#0b1410;
-  border:2px solid rgba(255,210,90,.28);box-shadow:0 0 40px rgba(255,190,80,.10)}
-.xmh-tag{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#ffd24d;margin-bottom:12px}
-.xmh h2{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.12;margin:0 0 14px;color:#fff}
-.xmh h2 em{font-style:normal;color:#ff6b6b}
-.xmh p{color:rgba(255,255,255,.78);line-height:1.6;margin:0 0 12px;font-size:1.02rem}
-.xmh ul{margin:6px 0 22px;padding:0;list-style:none;color:rgba(255,255,255,.86)}
-.xmh li{margin:7px 0;padding-left:26px;position:relative}
-.xmh li::before{content:'❄';position:absolute;left:0;color:#9fd8ff}
-.xmh-btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;
-  color:#0b1410;background:linear-gradient(135deg,#ffd24d,#ff9f43);border:2px solid #ffd24d;transition:box-shadow .25s,transform .25s}
-.xmh-btn:hover{box-shadow:0 0 22px rgba(255,200,80,.55);transform:translateY(-1px)}
-.xmh-shot{width:220px;height:auto;border-radius:22px;border:2px solid rgba(255,255,255,.14);box-shadow:0 18px 50px rgba(0,0,0,.45),0 0 30px rgba(255,90,90,.18)}
-@media (max-width:760px){.xmh{padding:40px 0 0}.xmh-card{grid-template-columns:1fr;padding:30px 24px;text-align:left}.xmh-shot{width:180px;margin:0 auto}}
+.wdh{padding:70px 0 20px}
+.wdh [data-l]{display:none}
+html:not([lang^="nl"]) .wdh [data-l="en"],html[lang^="nl"] .wdh [data-l="nl"]{display:revert}
+.wdh-card{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:center;padding:40px 44px;border-radius:26px;overflow:hidden;
+  background:radial-gradient(120% 140% at 0% 0%,rgba(80,170,255,.20),transparent 55%),radial-gradient(120% 140% at 100% 100%,rgba(255,90,200,.22),transparent 55%),#0a0f1f;
+  border:2px solid rgba(255,111,200,.45);box-shadow:0 0 40px rgba(255,111,200,.12)}
+.wdh-tag{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#ff9fdc;margin-bottom:12px}
+.wdh h2{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.12;margin:0 0 14px;color:#fff}
+.wdh h2 em{font-style:normal;color:#6fd3ff}
+.wdh p{color:rgba(255,255,255,.8);line-height:1.6;margin:0 0 12px;font-size:1.02rem}
+.wdh ul{margin:6px 0 22px;padding:0;list-style:none;color:rgba(255,255,255,.86)}
+.wdh li{margin:8px 0;line-height:1.45}
+.wdh-btn{align-items:center;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;color:#0b1230;background:linear-gradient(135deg,#6fd3ff,#ff8ad4);border:2px solid #6fd3ff;transition:box-shadow .25s}
+a.wdh-btn[data-l]{width:max-content;max-width:100%}
+html:not([lang^="nl"]) .wdh a.wdh-btn[data-l="en"],html[lang^="nl"] .wdh a.wdh-btn[data-l="nl"]{display:inline-block}
+.wdh-btn:hover{box-shadow:0 0 22px rgba(255,111,200,.55)}
+.wdh-shots{display:flex;gap:12px;justify-content:center;padding-top:12px}
+.wdh-shots img{width:32%;max-width:180px;height:auto;border-radius:18px;border:2px solid rgba(255,255,255,.16);box-shadow:0 14px 36px rgba(0,0,0,.45)}
+.wdh-shots img:nth-child(3),.wdh-shots img:nth-child(4){transform:translateY(-12px)}
+@media (max-width:800px){.wdh{padding:40px 0 0}.wdh-card{grid-template-columns:1fr;padding:30px 22px}}
 </style>
-<section class="xmh" id="christmas" data-xmas hidden aria-label="Christmas">
+<section class="wdh" id="wire-duel" aria-label="Circuit Trace multiplayer">
     <div class="c">
-        <div class="xmh-card">
+        <div class="wdh-card">
             <div>
-                <span class="xmh-tag"><span data-l="en">🎄 Happy holidays</span><span data-l="nl">🎄 Fijne feestdagen</span></span>
-                <h2><span data-l="en">Christmas in <em>Circuit Trace</em></span><span data-l="nl">Kerst in <em>Circuit Trace</em></span></h2>
-                <p data-l="en">Thank you for using our apps this year. Our puzzle game got a Christmas update, with plenty you can play for free until 6 January.</p>
-                <p data-l="nl">Bedankt dat je dit jaar onze apps gebruikte. Onze puzzelgame kreeg een kerstupdate, met veel dat je tot 6 januari gratis speelt.</p>
+                <span class="wdh-tag"><span data-l="en">⚡ New in Circuit Trace</span><span data-l="nl">⚡ Nieuw in Circuit Trace</span></span>
+                <h2><span data-l="en"><em>Wire Duel:</em> play together on the same wifi</span><span data-l="nl"><em>Stroomduel:</em> samen spelen op dezelfde wifi</span></h2>
+                <p data-l="en">Grab 2, 3 or 4 phones and play Circuit Trace against each other or as one team. It runs over your own wifi or a phone's hotspot, so you don't need internet.</p>
+                <p data-l="nl">Pak 2, 3 of 4 telefoons en speel Circuit Trace tegen elkaar of samen als één team. Het werkt via je eigen wifi of de hotspot van een telefoon, dus je hebt geen internet nodig.</p>
                 <ul data-l="en">
-                    <li>A free December puzzle every day, in Christmas shapes</li>
-                    <li>Free Winter Aurora theme with falling snow</li>
-                    <li>Christmas Edition: baubles, a garland and 50 Christmas puzzles</li>
+                    <li><strong>🏁 Race:</strong> everyone gets the same board, the first to finish it wins the round</li>
+                    <li><strong>💥 Sabotage:</strong> finished lines give you power. Hit the others with a glitch or a short circuit, or put up your shield</li>
+                    <li><strong>🤝 Together:</strong> one big board for the whole team, against the clock</li>
                 </ul>
                 <ul data-l="nl">
-                    <li>Elke dag een gratis decemberpuzzel in kerstvormen</li>
-                    <li>Gratis Winter Aurora-thema met vallende sneeuw</li>
-                    <li>Kersteditie: kerstballen, een slinger en 50 kerstpuzzels</li>
+                    <li><strong>🏁 Race:</strong> iedereen krijgt hetzelfde bord, wie het als eerste af heeft wint de ronde</li>
+                    <li><strong>💥 Sabotage:</strong> afgemaakte lijnen geven stroom. Val de anderen aan met een storing of kortsluiting, of zet je schild aan</li>
+                    <li><strong>🤝 Samen:</strong> één groot bord voor het hele team, tegen de klok</li>
                 </ul>
-                <a class="xmh-btn" data-l="en" href="https://circuittrace.app/themes.html#christmas">See the Christmas themes →</a>
-                <a class="xmh-btn" data-l="nl" href="https://circuittrace.app/themes.html#christmas">Bekijk de kerstthema's →</a>
+                <a class="wdh-btn" data-l="en" href="https://circuittrace.app/blog/wire-duel-wifi-multiplayer.html">How Wire Duel works →</a>
+                <a class="wdh-btn" data-l="nl" href="https://circuittrace.app/nl/blog/stroomduel-samen-spelen-op-wifi.html">Zo werkt Stroomduel →</a>
             </div>
-            <div>
-                <img class="xmh-shot" data-l="en" src="assets/ct-xmas-en.webp" width="360" height="757" alt="Circuit Trace Christmas theme: a gingerbread house board with baubles and a garland" loading="lazy" decoding="async">
-                <img class="xmh-shot" data-l="nl" src="assets/ct-xmas-nl.webp" width="360" height="757" alt="Circuit Trace kerstthema: een peperkoekhuisje-bord met kerstballen en een slinger" loading="lazy" decoding="async">
+            <div class="wdh-shots">
+                <img data-l="en" src="assets/ct-duel-lobby-en.webp" width="540" height="1170" alt="Wire Duel lobby with four players ready to start" loading="lazy" decoding="async">
+                <img data-l="nl" src="assets/ct-duel-lobby-nl.webp" width="540" height="1170" alt="Het startscherm van Stroomduel met vier spelers" loading="lazy" decoding="async">
+                <img data-l="en" src="assets/ct-duel-sabotage-en.webp" width="540" height="1170" alt="Sabotage: a shield stops a short circuit from the other player" loading="lazy" decoding="async">
+                <img data-l="nl" src="assets/ct-duel-sabotage-nl.webp" width="540" height="1170" alt="Sabotage: een schild houdt de kortsluiting van de ander tegen" loading="lazy" decoding="async">
+                <img data-l="en" src="assets/ct-duel-team-en.webp" width="540" height="1170" alt="Together: four players draw lines on one big board" loading="lazy" decoding="async">
+                <img data-l="nl" src="assets/ct-duel-team-nl.webp" width="540" height="1170" alt="Samen: vier spelers tekenen lijnen op één groot bord" loading="lazy" decoding="async">
             </div>
         </div>
     </div>
@@ -1854,7 +1859,7 @@ html:not([lang^="nl"]) .xmh [data-l="en"],html[lang^="nl"] .xmh [data-l="nl"]{di
                     Trace the circuit<br><span style="color:var(--fl)">restore the network</span>
                 </h2>
                 <p class="s-desc a-fade" style="transition-delay:.18s" data-i18n="fl.desc">
-                    Circuit Trace is a minimalist logic puzzle: draw one path per colour, cover every cell, restore the circuit. 700+ puzzles across 7 level packs — Circuit, Classic, Diodes, Portals, Arcade, Labyrinth and 3D Cube. New: a player rank with 50 ranks, daily quests, monthly events, the Power Grid city and pack mastery. Free on Google Play.
+                    Circuit Trace is a minimalist logic puzzle: draw one path per colour, cover every cell, restore the circuit. 700+ puzzles across 7 level packs — Circuit, Classic, Diodes, Portals, Arcade, Labyrinth and 3D Cube. New: Wire Duel, local multiplayer for 2 to 4 phones on the same wifi. Plus a player rank with 50 ranks, daily quests, monthly events, the Power Grid city and pack mastery. Free on Google Play.
                 </p>
 
                 <ul class="features">
@@ -1876,7 +1881,7 @@ html:not([lang^="nl"]) .xmh [data-l="en"],html[lang^="nl"] .xmh [data-l="nl"]{di
                         <div class="feat-ico fl">🏆</div>
                         <div class="feat-body">
                             <h4 data-i18n="fl.f3.h">Google Play Games</h4>
-                            <p data-i18n="fl.f3.p">27 achievements, global leaderboards and cloud save — your progress follows you across devices.</p>
+                            <p data-i18n="fl.f3.p">27 achievements and global leaderboards for the Daily, Time Trial and Endless.</p>
                         </div>
                     </li>
                     <li class="feat a-left" style="transition-delay:.32s">
@@ -2453,7 +2458,7 @@ html:not([lang^="nl"]) .xmh [data-l="en"],html[lang^="nl"] .xmh [data-l="nl"]{di
             </div>
             <div class="faq-item a-fade">
                 <button class="faq-q" aria-expanded="false"><span data-i18n="faq.q5">What is Circuit Trace?</span><span class="faq-icon">+</span></button>
-                <div class="faq-a"><div class="faq-a-inner" data-i18n="faq.a5">Circuit Trace is a minimalist logic puzzle game for Android, live on Google Play. 700+ puzzles across 7 level packs — Circuit Trace, Classic, Diodes, Portals, Arcade, Labyrinth and the new 3D Cube — plus Endless, Expert preview, Daily Challenge, Weekly Puzzles and 60-second Time Trial. A built-in Puzzle Editor lets you design your own puzzles and share them with friends via short codes. Google Play Games integration (27 achievements, leaderboards, cloud save). Six languages. Free with optional €3.99 Remove Ads IAP. Since December 2026 it also has a player rank with 50 ranks and rewards you can only earn, daily quests, monthly events, the Power Grid city map and pack mastery.</div></div>
+                <div class="faq-a"><div class="faq-a-inner" data-i18n="faq.a5">Circuit Trace is a minimalist logic puzzle game for Android, live on Google Play. 700+ puzzles across 7 level packs — Circuit Trace, Classic, Diodes, Portals, Arcade, Labyrinth and the new 3D Cube — plus Endless, Expert preview, Daily Challenge, Weekly Puzzles and 60-second Time Trial. A built-in Puzzle Editor lets you design your own puzzles and share them with friends via short codes. Google Play Games integration (27 achievements, leaderboards). Six languages. Free with optional €3.99 Remove Ads IAP. Since December 2026 it also has a player rank with 50 ranks and rewards you can only earn, daily quests, monthly events, the Power Grid city map and pack mastery.</div></div>
             </div>
             <div class="faq-item a-fade">
                 <button class="faq-q" aria-expanded="false"><span data-i18n="faq.qct1">What game modes does Circuit Trace have?</span><span class="faq-icon">+</span></button>
@@ -2570,13 +2575,13 @@ const T = {
         'fl.by':        'Game by Grounded Studio',
         'fl.tag.text':  '✅ Live on Google Play',
         'fl.h2':        'Trace the circuit<br><span style="color:var(--fl)">restore the network</span>',
-        'fl.desc':      'Circuit Trace is a minimalist logic puzzle: draw one path per colour, cover every cell, restore the circuit. 700+ puzzles across 7 level packs — Circuit, Classic, Diodes, Portals, Arcade, Labyrinth and 3D Cube. New: a player rank with 50 ranks, daily quests, monthly events, the Power Grid city and pack mastery. Free on Google Play.',
+        'fl.desc':      'Circuit Trace is a minimalist logic puzzle: draw one path per colour, cover every cell, restore the circuit. 700+ puzzles across 7 level packs — Circuit, Classic, Diodes, Portals, Arcade, Labyrinth and 3D Cube. New: Wire Duel, local multiplayer for 2 to 4 phones on the same wifi. Plus a player rank with 50 ranks, daily quests, monthly events, the Power Grid city and pack mastery. Free on Google Play.',
         'fl.f1.h':      '700 puzzles · 7 packs',
         'fl.f1.p':      'Circuit Trace, Classic (pure flow), Diodes (one-way), Portals (teleport), Arcade (mastery), Labyrinth (shaped boards & walls) and 3D Cube (all six sides of a cube) — 100 puzzles each.',
         'fl.f2.h':      'Daily · Weekly · Time Trial',
         'fl.f2.p':      'Daily Challenge, six Weekly Puzzles per week, 60-second Time Trial — plus infinite Endless mode.',
         'fl.f3.h':      'Google Play Games',
-        'fl.f3.p':      '27 achievements, global leaderboards and cloud save — your progress follows you across devices.',
+        'fl.f3.p':      '27 achievements and global leaderboards for the Daily, Time Trial and Endless.',
         'fl.f4.h':      'Free · optional €3.99 Remove Ads',
         'fl.f4.p':      'Ads only between campaign levels — never during gameplay. Optional one-time IAP to remove them forever.',
         'fl.cta.small': 'Get it on',
@@ -2653,7 +2658,7 @@ const T = {
         'faq.qvg2':     'What does FreshGarant PRO unlock?',
         'faq.avg2':     'PRO unlocks AI-generated recipes tailored to your soon-to-expire ingredients (powered by Gemini), family sharing so everyone sees the same fridge in real time, an AI weekly meal plan, and hands-free cook mode — a recipe reader that scrolls itself while your hands are covered in flour.',
         'faq.q5':       'What is Circuit Trace?',
-        'faq.a5':       'Circuit Trace is a minimalist logic puzzle game for Android, live on Google Play. 700+ puzzles across 7 level packs — Circuit Trace, Classic, Diodes, Portals, Arcade, Labyrinth and the new 3D Cube — plus Endless, Expert preview, Daily Challenge, Weekly Puzzles and 60-second Time Trial. A built-in Puzzle Editor lets you design your own puzzles and share them with friends via short codes. Google Play Games integration (27 achievements, leaderboards, cloud save). Six languages. Free with optional €3.99 Remove Ads IAP. Since December 2026 it also has a player rank with 50 ranks and rewards you can only earn, daily quests, monthly events, the Power Grid city map and pack mastery.',
+        'faq.a5':       'Circuit Trace is a minimalist logic puzzle game for Android, live on Google Play. 700+ puzzles across 7 level packs — Circuit Trace, Classic, Diodes, Portals, Arcade, Labyrinth and the new 3D Cube — plus Endless, Expert preview, Daily Challenge, Weekly Puzzles and 60-second Time Trial. A built-in Puzzle Editor lets you design your own puzzles and share them with friends via short codes. Google Play Games integration (27 achievements, leaderboards). Six languages. Free with optional €3.99 Remove Ads IAP. Since December 2026 it also has a player rank with 50 ranks and rewards you can only earn, daily quests, monthly events, the Power Grid city map and pack mastery.',
         'faq.qct1':     'What game modes does Circuit Trace have?',
         'faq.act1':     'Seven level packs of 100 puzzles each (700+ total): Circuit Trace (the main campaign — ten sectors each introducing a new mechanic), Classic (pure Flow-style without any mechanics), Diodes (one-way arrows), Portals (teleport across the board), Arcade (all mechanics stacked for mastery) and Labyrinth (new: shaped boards with holes and walls). Plus Endless (infinite generated puzzles, seven difficulty levels from 5×5 to 8×8), Expert preview (random sector 8-9 puzzle), Daily Challenge, Weekly Puzzles, and 60-second Time Trial.',
         'faq.qct2':     'Does Circuit Trace have ads?',
@@ -2726,13 +2731,13 @@ const T = {
         'fl.by':        'Game van Grounded Studio',
         'fl.tag.text':  '✅ Live op Google Play',
         'fl.h2':        'Verbind het circuit<br><span style="color:var(--fl)">herstel het netwerk</span>',
-        'fl.desc':      'Circuit Trace is een minimalistische logica-puzzel: teken één pad per kleur, bedek elke cel, herstel het circuit. 700+ puzzels over 7 levelpakketten — Circuit, Classic, Diodes, Portals, Arcade, Labyrinth en 3D Cube. Nieuw: een eigen rang met 50 rangen, dagopdrachten, maand-events, het Stroomnet en meesterschap. Gratis op Google Play.',
+        'fl.desc':      'Circuit Trace is een minimalistische logica-puzzel: teken één pad per kleur, bedek elke cel, herstel het circuit. 700+ puzzels over 7 levelpakketten — Circuit, Classic, Diodes, Portals, Arcade, Labyrinth en 3D Cube. Nieuw: Stroomduel, samen spelen met 2 tot 4 telefoons op dezelfde wifi. En een eigen rang met 50 rangen, dagopdrachten, maand-events, het Stroomnet en meesterschap. Gratis op Google Play.',
         'fl.f1.h':      '700 puzzels · 7 pakketten',
         'fl.f1.p':      'Circuit Trace, Classic (pure flow), Diodes (eenrichting), Portals (teleport), Arcade (mastery), Labyrinth (vormen & muren) en 3D Cube (alle zes de zijden van een kubus) — 100 puzzels per pakket.',
         'fl.f2.h':      'Daily · Weekly · Time Trial',
         'fl.f2.p':      'Dagelijkse Challenge, zes Wekelijkse Puzzels per week, 60-seconden Time Trial — plus oneindige Endless mode.',
         'fl.f3.h':      'Google Play Games',
-        'fl.f3.p':      '27 achievements, wereldwijde leaderboards en cloud save — je voortgang volgt je over apparaten heen.',
+        'fl.f3.p':      '27 achievements en wereldwijde ranglijsten voor Daily, Time Trial en Endless.',
         'fl.f4.h':      'Gratis · optionele €3.99 Remove Ads',
         'fl.f4.p':      'Ads alleen tussen campaign levels — nooit tijdens gameplay. Optionele eenmalige IAP om ze voorgoed te verwijderen.',
         'fl.cta.small': 'Download op',
@@ -2809,7 +2814,7 @@ const T = {
         'faq.qvg2':     'Wat ontgrendelt FreshGarant PRO?',
         'faq.avg2':     'PRO ontgrendelt AI-recepten afgestemd op je bijna-vervallen ingrediënten (via Gemini), gezinsdelen zodat iedereen realtime dezelfde koelkast ziet, een AI-weekmenu, en handsfree kookmodus — een receptenlezer die zichzelf scrollt terwijl je handen onder het meel zitten.',
         'faq.q5':       'Wat is Circuit Trace?',
-        'faq.a5':       'Circuit Trace is een minimalistische logica-puzzelgame voor Android, nu live op Google Play. 700+ puzzels over 7 levelpakketten — Circuit Trace, Classic, Diodes, Portals, Arcade, Labyrinth en 3D Cube — plus Endless, Expert preview, Dagelijkse Challenge, Wekelijkse Puzzels en 60-seconden Time Trial. Een ingebouwde Puzzle Editor laat je eigen puzzels bouwen en delen met vrienden via korte codes. Google Play Games integratie (27 achievements, leaderboards, cloud save). Zes talen. Gratis met optionele €3,99 Remove Ads IAP. Sinds december 2026 heeft het ook een eigen rang met 50 rangen en beloningen die je alleen kunt verdienen, dagopdrachten, maand-events, het Stroomnet en meesterschap.',
+        'faq.a5':       'Circuit Trace is een minimalistische logica-puzzelgame voor Android, nu live op Google Play. 700+ puzzels over 7 levelpakketten — Circuit Trace, Classic, Diodes, Portals, Arcade, Labyrinth en 3D Cube — plus Endless, Expert preview, Dagelijkse Challenge, Wekelijkse Puzzels en 60-seconden Time Trial. Een ingebouwde Puzzle Editor laat je eigen puzzels bouwen en delen met vrienden via korte codes. Google Play Games integratie (27 achievements, leaderboards). Zes talen. Gratis met optionele €3,99 Remove Ads IAP. Sinds december 2026 heeft het ook een eigen rang met 50 rangen en beloningen die je alleen kunt verdienen, dagopdrachten, maand-events, het Stroomnet en meesterschap.',
         'faq.qct1':     'Welke game modes heeft Circuit Trace?',
         'faq.act1':     'Zeven levelpakketten van 100 puzzels per stuk (700+ totaal): Circuit Trace (de hoofd-campagne — tien sectoren elk met een nieuwe mechaniek), Classic (pure Flow-stijl zonder mechanieken), Diodes (eenrichtings-pijlen), Portals (teleport over het bord), Arcade (alle mechanieken gestapeld voor mastery) en Labyrinth (nieuw: borden met vormen, gaten en muren). Plus Endless (oneindig veel puzzels, zeven moeilijkheidsniveaus van 5×5 tot 8×8), Expert preview (willekeurige sector 8-9 puzzel), Dagelijkse Challenge, Wekelijkse Puzzels, en 60-seconden Time Trial.',
         'faq.qct2':     'Zitten er ads in Circuit Trace?',
@@ -3025,6 +3030,6 @@ if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
 </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cdf3c759a2fe471dbfebf7881448bf17"}'></script>
 <script src="/assets/brand.js?v=20261128" defer></script>
-<script src="/assets/xmas.js?v=20261214" defer></script>
+<script src="/assets/xmas.js?v=20261228" defer></script>
 </body>
 </html>
