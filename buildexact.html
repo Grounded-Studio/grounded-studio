@@ -1504,7 +1504,12 @@ function applyLang(l, animate) {
     const run = () => {
         document.documentElement.lang = l;
         const bv = document.getElementById('bxVideo');
-        if (bv && bv.dataset[l] && bv.getAttribute('src') !== bv.dataset[l]) bv.setAttribute('src', bv.dataset[l]);
+        // Fresh iframe: a lazy one that has not loaded yet keeps loading its first src
+        if (bv && bv.dataset[l] && bv.getAttribute('src') !== bv.dataset[l]) {
+            const fresh = bv.cloneNode(false);
+            fresh.setAttribute('src', bv.dataset[l]);
+            bv.replaceWith(fresh);
+        }
         document.querySelectorAll('[data-i18n]').forEach(el => {
             if (dict[el.dataset.i18n]) el.textContent = dict[el.dataset.i18n];
         });
