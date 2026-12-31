@@ -41,8 +41,8 @@
         "applicationCategory": "GameApplication",
         "genre": "Board game",
         "operatingSystem": "Android",
-        "inLanguage": ["en", "nl"],
-        "description": "A pawn race board game with a deck of cards instead of dice. World tour, daily challenge, weekly events and live online or wifi multiplayer for 2 to 4 players.",
+        "inLanguage": ["en", "nl", "de", "es"],
+        "description": "A pawn race board game with a deck of cards instead of dice. World tour with a rematch, daily challenge, weekly missions and events, a tournament on one phone, and live online or wifi multiplayer for 2 to 4 players.",
         "image": "https://grounded-studio.app/assets/og-tumblepawns.jpg?v=3",
         "url": "https://tumblepawns.com/",
         "installUrl": "https://play.google.com/store/apps/details?id=app.groundedstudio.tumblepawns",
@@ -231,6 +231,14 @@
         .vid-play:hover span, .vid-play:focus-visible span { transform:scale(1.08); }
         .vid-play svg { width:30px; height:30px; margin-left:5px; }
         .vid-note { margin-top:14px; font-size:.8rem; opacity:.65; }
+        .new-section { scroll-margin-top:40px; padding:60px 0 60px; position:relative; }
+        .new-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:28px; }
+        .new-card { text-align:center; }
+        .new-phone { max-width:230px; margin:0 auto 20px; padding:6px; border-radius:32px; background:linear-gradient(145deg,rgba(92,203,255,.45),rgba(92,203,255,.12)); box-shadow:0 20px 44px rgba(0,0,0,.55); }
+        .new-phone img { width:100%; height:auto; border-radius:26px; }
+        .new-card h3 { font-size:1.02rem; font-weight:700; margin-bottom:6px; }
+        .new-card p { font-size:.88rem; color:var(--muted); line-height:1.65; max-width:300px; margin:0 auto; }
+        @media (max-width:900px) { .new-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:36px 18px; } }
         .editor-section { padding:60px 0 100px; position:relative; }
         .editor-section::before { content:''; position:absolute; inset:0; pointer-events:none; background:radial-gradient(ellipse 60% 50% at 30% 50%,rgba(92,203,255,.08) 0%,transparent 70%); }
         .editor-wrap { display:grid; grid-template-columns:1fr 300px; gap:72px; align-items:center; position:relative; z-index:1; }
@@ -524,19 +532,52 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
     </div>
 </div>
 
+<!-- NEW IN 1.5.0 -->
+<section class="new-section" id="new">
+    <div class="c">
+        <div style="max-width:640px; margin-bottom:40px" class="a-fade">
+            <div class="section-label"><span>●</span> <span class="en">New in version 1.5.0</span><span class="nl">Nieuw in versie 1.5.0</span></div>
+            <h2 class="section-title"><span class="en">Missions, cups<br>and victory dances.</span><span class="nl">Missies, bekers<br>en dansjes.</span></h2>
+            <p class="section-sub"><span class="en">The new version is on Google Play now. You can also share a link to your online game: your friend taps it and joins you.</span><span class="nl">De nieuwe versie staat nu op Google Play. Je kunt ook een link naar je online spel delen: je vriend tikt erop en doet mee.</span></p>
+        </div>
+        <div class="new-grid">
+            <div class="new-card a-fade" style="transition-delay:.00s">
+                <div class="new-phone"><img class="en" src="../assets/tumblepawns/screen-missions-en.webp?v=20261231" alt="Weekly missions with a treasure chest" width="558" height="1210" loading="lazy" decoding="async"><img class="nl" src="../assets/tumblepawns/screen-missions-nl.webp?v=20261231" alt="Weekmissies met een schatkist" width="558" height="1210" loading="lazy" decoding="async"></div>
+                <h3><span class="en">Weekly missions</span><span class="nl">Weekmissies</span></h3>
+                <p><span class="en">Three new missions every week. Finish them all and open a chest with 500 coins. Open four chests for a card back you cannot buy.</span><span class="nl">Elke week drie nieuwe missies. Haal ze alle drie en open een kist met 500 munten. Vier kisten open? Dan krijg je een kaartrug die niet te koop is.</span></p>
+            </div>
+            <div class="new-card a-fade" style="transition-delay:.08s">
+                <div class="new-phone"><img class="en" src="../assets/tumblepawns/screen-rematch-en.webp?v=20261231" alt="The rematch of the world tour with golden cups" width="558" height="1210" loading="lazy" decoding="async"><img class="nl" src="../assets/tumblepawns/screen-rematch-nl.webp?v=20261231" alt="De revanche van de wereldtour met gouden bekers" width="558" height="1210" loading="lazy" decoding="async"></div>
+                <h3><span class="en">Rematch of the bosses</span><span class="nl">Revanche van de bazen</span></h3>
+                <p><span class="en">Won all six cities? The bosses come back sharper, with two city rules at once. Win a golden cup from every boss.</span><span class="nl">Alle zes steden gewonnen? De bazen komen scherper terug, met twee stadsregels tegelijk. Win van elke baas een gouden beker.</span></p>
+            </div>
+            <div class="new-card a-fade" style="transition-delay:.16s">
+                <div class="new-phone"><img class="en" src="../assets/tumblepawns/screen-cup-en.webp?v=20261231" alt="The winner of a tournament on the podium with the cup" width="558" height="1210" loading="lazy" decoding="async"><img class="nl" src="../assets/tumblepawns/screen-cup-nl.webp?v=20261231" alt="De winnaar van een toernooi op het podium met de beker" width="558" height="1210" loading="lazy" decoding="async"></div>
+                <h3><span class="en">Tournament on one phone</span><span class="nl">Toernooi op één telefoon</span></h3>
+                <p><span class="en">Three games with the same people, points for every place, and one winner with the cup.</span><span class="nl">Drie potjes met dezelfde mensen, punten voor elke plek, en één winnaar met de beker.</span></p>
+            </div>
+            <div class="new-card a-fade" style="transition-delay:.24s">
+                <div class="new-phone"><img class="en" src="../assets/tumblepawns/screen-dances-en.webp?v=20261231" alt="The victory dances in the shop" width="558" height="1210" loading="lazy" decoding="async"><img class="nl" src="../assets/tumblepawns/screen-dances-nl.webp?v=20261231" alt="De dansjes in de winkel" width="558" height="1210" loading="lazy" decoding="async"></div>
+                <h3><span class="en">Victory dances</span><span class="nl">Dansjes</span></h3>
+                <p><span class="en">Choose how your pawn celebrates on the podium, from a deep bow to a somersault.</span><span class="nl">Kies hoe jouw pion feestviert op het podium, van een diepe buiging tot een salto.</span></p>
+            </div>
+        </div>
+    </div>
+</section>
+
 <!-- MULTIPLAYER -->
 <section class="editor-section" id="multiplayer">
     <div class="c">
         <div class="editor-wrap">
             <div class="editor-text a-fade">
-                <div class="section-label"><span>●</span> <span class="en">New: play with three friends</span><span class="nl">Nieuw: speel met drie vrienden</span></div>
+                <div class="section-label"><span>●</span> <span class="en">Play with three friends</span><span class="nl">Speel met drie vrienden</span></div>
                 <h2 class="section-title"><span class="en">Everyone on<br>their own phone.</span><span class="nl">Ieder op zijn<br>eigen telefoon.</span></h2>
                 <p class="section-sub"><span class="en">Tap Play online and other players are found for you, or invite your friends. If a place stays empty, the computer fills it after 20 seconds, so you never wait long. No account needed.</span><span class="nl">Tik op Speel online en er worden vanzelf medespelers gezocht, of nodig je vrienden uit. Blijft er een plek leeg, dan vult de computer die na 20 seconden, dus je wacht nooit lang. Geen account nodig.</span></p>
                 <ul class="editor-features">
                     <li><span class="en"><strong>2 to 4 players</strong>, each on their own phone</span><span class="nl"><strong>2 tot 4 spelers</strong>, ieder op zijn eigen telefoon</span></li>
-                    <li><span class="en"><strong>With friends</strong>: tap up to three friends and start a game together, new in version 1.4.0</span><span class="nl"><strong>Met vrienden</strong>: tik tot drie vrienden aan en start samen een potje, nieuw in versie 1.4.0</span></li>
+                    <li><span class="en"><strong>With friends</strong>: tap up to three friends and start a game together, or send them a link</span><span class="nl"><strong>Met vrienden</strong>: tik tot drie vrienden aan en start samen een potje, of stuur ze een link</span></li>
                     <li><span class="en"><strong>Never stuck</strong>: if you drop out, the computer plays on for you until you come back</span><span class="nl"><strong>Nooit vast</strong>: val je weg, dan speelt de computer door tot je terug bent</span></li>
-                    <li><span class="en"><strong>One phone?</strong> Pass it around with Play together</span><span class="nl"><strong>Eén telefoon?</strong> Geef hem door met Samen spelen</span></li>
+                    <li><span class="en"><strong>One phone?</strong> Pass it around with Play together, or play a tournament of three games</span><span class="nl"><strong>Eén telefoon?</strong> Geef hem door met Samen spelen, of speel een toernooi van drie potjes</span></li>
                     <li><span class="en"><strong>Same wifi?</strong> Then you can play without internet</span><span class="nl"><strong>Zelfde wifi?</strong> Dan speel je zonder internet</span></li>
                 </ul>
             </div>
@@ -702,7 +743,7 @@ html[lang^="nl"] .xp [data-xp-lang="nl"],html:not([lang^="nl"]) .xp [data-xp-lan
         <div style="max-width:640px; margin-bottom:16px" class="a-fade">
             <div class="section-label"><span>●</span> <span class="en">Collect</span><span class="nl">Verzamelen</span></div>
             <h2 class="section-title"><span class="en">Make the game<br>your own.</span><span class="nl">Maak de game<br>helemaal van jou.</span></h2>
-            <p class="section-sub"><span class="en">There are 16 pawns, 8 boards and 8 card backs to collect. Win coins by playing and unlock your favourites. You never need to pay to win.</span><span class="nl">Er zijn 16 pionnen, 8 borden en 8 kaartruggen om te verzamelen. Verdien munten door te spelen en speel je favorieten vrij. Je hoeft nooit te betalen om te winnen.</span></p>
+            <p class="section-sub"><span class="en">There are 16 pawns, 8 boards, 9 card backs and 7 victory dances to collect. Win coins by playing and unlock your favourites. You never need to pay to win.</span><span class="nl">Er zijn 16 pionnen, 8 borden, 9 kaartruggen en 7 overwinningsdansjes om te verzamelen. Verdien munten door te spelen en speel je favorieten vrij. Je hoeft nooit te betalen om te winnen.</span></p>
         </div>
         <div class="achievements-grid">
             <div class="ach-tile a-fade"><img src="../assets/tumblepawns/pawn_classic.webp" alt="" loading="lazy" decoding="async"><span class="en">Classic</span><span class="nl">Klassiek</span></div>
