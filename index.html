@@ -37,10 +37,10 @@
 
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"VideoObject","name":"4 free apps for everyday life: pets, food, building & a puzzle game | Grounded Studio",
-     "description":"Wagbook, FreshGarant, BuildExact and Circuit Trace in action: real screens from all Grounded Studio apps.",
-     "thumbnailUrl":"https://grounded-studio.app/assets/video-all-apps.webp","uploadDate":"2026-12-06T12:00:00+01:00","duration":"PT2M2S",
-     "embedUrl":"https://www.youtube-nocookie.com/embed/7ca3pLl_HG8","contentUrl":"https://youtu.be/7ca3pLl_HG8",
+    {"@context":"https://schema.org","@type":"VideoObject","name":"One Day, One Studio | Apps and Games by Grounded Studio",
+     "description":"One day with three apps and two games by Grounded Studio: Wagbook, BuildExact, FreshGarant, Circuit Trace and Tumblepawns.",
+     "thumbnailUrl":"https://grounded-studio.app/assets/video-one-day.webp","uploadDate":"2026-12-30T22:00:00+01:00","duration":"PT1M46S",
+     "embedUrl":"https://www.youtube-nocookie.com/embed/npEOWHcmqjA","contentUrl":"https://youtu.be/npEOWHcmqjA",
      "publisher":{"@type":"Organization","name":"Grounded Studio","url":"https://grounded-studio.app/"}}
     </script>
     <script type="application/ld+json">
@@ -1393,6 +1393,7 @@
         .vid-wrap img, .vid-wrap iframe { position:absolute; inset:0; width:100%; height:100%; border:0; object-fit:cover; }
         .vid-play { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; background:rgba(6,6,10,.18);
             border:0; cursor:pointer; transition:background .25s; }
+        #studioVideo .vid-play { padding:0 0 14.6%; } /* button sits in the dark circle of the picture */
         .vid-play:hover { background:rgba(6,6,10,.05); }
         .vid-play span { width:84px; height:84px; border-radius:50%; background:linear-gradient(135deg,var(--gs),var(--gs2));
             display:flex; align-items:center; justify-content:center; box-shadow:0 0 40px var(--gs-glow); transition:transform .25s; }
@@ -1804,14 +1805,14 @@ html:not([lang^="nl"]) .wdh a.wdh-btn[data-l="en"],html[lang^="nl"] .wdh a.wdh-b
             <span>●</span>&nbsp;<span data-i18n="video.tag">Watch</span>
         </div>
         <h2 class="s-title a-fade" style="text-align:center;transition-delay:.08s" data-i18n-html="video.h2">
-            All our apps <span style="color:var(--gs)">in 2 minutes</span>
+            One day, <span style="color:var(--gs)">one studio</span>
         </h2>
         <p class="s-desc a-fade" style="transition-delay:.16s" data-i18n="video.desc">
-            Wagbook, FreshGarant, BuildExact and Circuit Trace in action: real screens, no actors.
+            Morning with your pet, off to work, dinner and then game night: one day with our three apps and two games.
         </p>
         <div class="vid-wrap a-fade" style="transition-delay:.22s" id="studioVideo">
-            <img src="assets/video-all-apps.webp" alt="Grounded Studio: all apps in one video" width="1280" height="720" loading="lazy" decoding="async">
-            <button class="vid-play" type="button" data-yt="7ca3pLl_HG8" aria-label="Play video" data-i18n-aria="video.play">
+            <img src="assets/video-one-day.webp" alt="One day. One studio. All Grounded Studio apps and games in one video" width="1280" height="720" loading="lazy" decoding="async">
+            <button class="vid-play" type="button" data-yt="npEOWHcmqjA" aria-label="Play video" data-i18n-aria="video.play">
                 <span><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
             </button>
         </div>
@@ -1824,7 +1825,7 @@ html:not([lang^="nl"]) .wdh a.wdh-btn[data-l="en"],html[lang^="nl"] .wdh a.wdh-b
         b.addEventListener('click', function () {
             var f = document.createElement('iframe');
             f.src = 'https://www.youtube-nocookie.com/embed/' + b.getAttribute('data-yt') + '?autoplay=1&rel=0';
-            f.title = 'Grounded Studio – all apps';
+            f.title = 'One Day, One Studio – Grounded Studio';
             f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
             f.allowFullscreen = true;
             var w = document.getElementById('studioVideo');
@@ -2535,8 +2536,8 @@ const T = {
         'hero.h1':      'Apps and games<br>that just work',
         'hero.sub':     'We build intuitive apps and focused games — from construction calculations and food tracking to logic puzzles. Made with passion and precision.',
         'video.tag':    'Watch',
-        'video.h2':     'All our apps <span style="color:var(--gs)">in 2 minutes</span>',
-        'video.desc':   'Wagbook, FreshGarant, BuildExact and Circuit Trace in action: real screens, no actors.',
+        'video.h2':     'One day, <span style="color:var(--gs)">one studio</span>',
+        'video.desc':   'Morning with your pet, off to work, dinner and then game night: one day with our three apps and two games.',
         'video.note':   'The video loads from YouTube (privacy-enhanced mode) only when you press play.',
         'video.play':   'Play video',
         'scroll':       'Scroll',
@@ -2691,8 +2692,8 @@ const T = {
         'hero.h1':      'Apps en games<br>die werken',
         'hero.sub':     'Wij bouwen intuïtieve apps en focused games die je dagelijks leven eenvoudiger — of even leuker — maken. Van bouwcalculaties en voedseltracking tot logica-puzzels.',
         'video.tag':    'Bekijk',
-        'video.h2':     'Al onze apps <span style="color:var(--gs)">in 2 minuten</span>',
-        'video.desc':   'Kwispelboek, FreshGarant, BuildExact en Circuit Trace in actie: echte schermen, geen acteurs.',
+        'video.h2':     'Eén dag, <span style="color:var(--gs)">één studio</span>',
+        'video.desc':   'Ochtend met je huisdier, aan het werk, eten koken en dan spelletjesavond: één dag met onze drie apps en twee games. De video is in het Engels.',
         'video.note':   'De video wordt pas van YouTube geladen (privacy-modus) als je op afspelen drukt.',
         'video.play':   'Video afspelen',
         'scroll':       'Scroll',
