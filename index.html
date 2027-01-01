@@ -44,6 +44,13 @@
      "publisher":{"@type":"Organization","name":"Grounded Studio","url":"https://grounded-studio.app/"}}
     </script>
     <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"VideoObject","name":"One Studio, Two Worlds | Circuit Trace & Tumblepawns by Grounded Studio",
+     "description":"One small studio from the Netherlands, two very different games: the puzzle game Circuit Trace and the card race Tumblepawns.",
+     "thumbnailUrl":"https://grounded-studio.app/assets/video-two-worlds.webp","uploadDate":"2027-01-01T14:00:00+01:00","duration":"PT1M20S",
+     "embedUrl":"https://www.youtube-nocookie.com/embed/YEBTu_uLay0","contentUrl":"https://youtu.be/YEBTu_uLay0",
+     "publisher":{"@type":"Organization","name":"Grounded Studio","url":"https://grounded-studio.app/"}}
+    </script>
+    <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@graph": [
@@ -1394,13 +1401,15 @@
         .vid-play { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; background:rgba(6,6,10,.18);
             border:0; cursor:pointer; transition:background .25s; }
         #studioVideo .vid-play { padding:0 0 14.6%; } /* button sits in the dark circle of the picture */
+        #worldsVideo .vid-play { padding:0 0 16.9%; } /* button sits on the slash of the logo */
         .vid-play:hover { background:rgba(6,6,10,.05); }
+        .vid-sub { margin:84px 0 14px; font-size:clamp(1.7rem,3.6vw,2.6rem); font-weight:800; line-height:1.15; letter-spacing:-.02em; text-align:center; }
         .vid-play span { width:84px; height:84px; border-radius:50%; background:linear-gradient(135deg,var(--gs),var(--gs2));
             display:flex; align-items:center; justify-content:center; box-shadow:0 0 40px var(--gs-glow); transition:transform .25s; }
         .vid-play:hover span { transform:scale(1.08); }
         .vid-play svg { width:30px; height:30px; margin-left:5px; }
         .vid-note { margin-top:14px; font-size:.8rem; color:var(--muted); }
-        @media (max-width:640px) { .video-section { padding:20px 0 70px; } .vid-play span { width:66px; height:66px; } }
+        @media (max-width:640px) { .video-section { padding:20px 0 70px; } .vid-sub { margin-top:56px; } .vid-play span { width:66px; height:66px; } }
         /* ── Hero v2 (2026-12-11): text left, one phone cycling through the 4 apps ── */
         .hero.hx2 { text-align:left; align-items:stretch; padding:110px 28px 120px; }
         .hx2-wrap { position:relative; z-index:1; width:100%; max-width:1180px; margin:0 auto; display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); gap:64px; align-items:start; }
@@ -1812,7 +1821,19 @@ html:not([lang^="nl"]) .wdh a.wdh-btn[data-l="en"],html[lang^="nl"] .wdh a.wdh-b
         </p>
         <div class="vid-wrap a-fade" style="transition-delay:.22s" id="studioVideo">
             <img src="assets/video-one-day.webp" alt="One day. One studio. All Grounded Studio apps and games in one video" width="1280" height="720" loading="lazy" decoding="async">
-            <button class="vid-play" type="button" data-yt="npEOWHcmqjA" aria-label="Play video" data-i18n-aria="video.play">
+            <button class="vid-play" type="button" data-yt="npEOWHcmqjA" data-title="One Day, One Studio – Grounded Studio" aria-label="Play video" data-i18n-aria="video.play">
+                <span><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+            </button>
+        </div>
+        <h3 class="vid-sub a-fade" data-i18n-html="video2.h3">
+            One studio, <span style="color:var(--gs)">two worlds</span>
+        </h3>
+        <p class="s-desc a-fade" style="transition-delay:.08s" data-i18n="video2.desc">
+            Puzzles full of light or a wild race with pawns: meet our two games, Circuit Trace and Tumblepawns.
+        </p>
+        <div class="vid-wrap a-fade" style="transition-delay:.16s" id="worldsVideo">
+            <img src="assets/video-two-worlds.webp" alt="One studio. Two worlds. The games Circuit Trace and Tumblepawns" width="1280" height="720" loading="lazy" decoding="async">
+            <button class="vid-play" type="button" data-yt="YEBTu_uLay0" data-title="One Studio, Two Worlds – Grounded Studio" aria-label="Play video" data-i18n-aria="video.play">
                 <span><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
             </button>
         </div>
@@ -1820,18 +1841,16 @@ html:not([lang^="nl"]) .wdh a.wdh-btn[data-l="en"],html[lang^="nl"] .wdh a.wdh-b
     </div>
     <script>
     (function () {
-        var b = document.querySelector('#studioVideo .vid-play');
-        if (!b) return;
-        b.addEventListener('click', function () {
+        document.querySelectorAll('#video .vid-play').forEach(function (b) { b.addEventListener('click', function () {
             var f = document.createElement('iframe');
             f.src = 'https://www.youtube-nocookie.com/embed/' + b.getAttribute('data-yt') + '?autoplay=1&rel=0';
-            f.title = 'One Day, One Studio – Grounded Studio';
+            f.title = b.getAttribute('data-title');
             f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
             f.allowFullscreen = true;
-            var w = document.getElementById('studioVideo');
+            var w = b.parentNode;
             w.innerHTML = '';
             w.appendChild(f);
-        });
+        }); });
     })();
     </script>
 </section>
@@ -2538,6 +2557,8 @@ const T = {
         'video.tag':    'Watch',
         'video.h2':     'One day, <span style="color:var(--gs)">one studio</span>',
         'video.desc':   'Morning with your pet, off to work, dinner and then game night: one day with our three apps and two games.',
+        'video2.h3':    'One studio, <span style="color:var(--gs)">two worlds</span>',
+        'video2.desc':  'Puzzles full of light or a wild race with pawns: meet our two games, Circuit Trace and Tumblepawns.',
         'video.note':   'The video loads from YouTube (privacy-enhanced mode) only when you press play.',
         'video.play':   'Play video',
         'scroll':       'Scroll',
@@ -2694,6 +2715,8 @@ const T = {
         'video.tag':    'Bekijk',
         'video.h2':     'Eén dag, <span style="color:var(--gs)">één studio</span>',
         'video.desc':   'Ochtend met je huisdier, aan het werk, eten koken en dan spelletjesavond: één dag met onze drie apps en twee games. De video is in het Engels.',
+        'video2.h3':    'Eén studio, <span style="color:var(--gs)">twee werelden</span>',
+        'video2.desc':  'Puzzels vol licht of een wilde race met pionnen: maak kennis met onze twee games, Circuit Trace en Tumblepawns. De video is in het Engels.',
         'video.note':   'De video wordt pas van YouTube geladen (privacy-modus) als je op afspelen drukt.',
         'video.play':   'Video afspelen',
         'scroll':       'Scroll',
